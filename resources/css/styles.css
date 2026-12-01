@@ -13,7 +13,7 @@
 }
 
 html{
-    color: #333;
+    color: #2F1500;
     font-family: Plus Jakarta Sans, sans-serif;
     font-weight: 500;
     font-size: 20px;
@@ -28,7 +28,7 @@ header{
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.5)),
         url('img/teste1.jpg');
-    height: 100vh;
+    height: 90vh;
     background-size: cover;
     background-position: center;
 }
@@ -62,7 +62,6 @@ header{
 }
 
 .tags-top{
-    height: auto;
     border: 4px solid #492716;
     background-color: #492716;
     border-radius: 7px;
@@ -82,6 +81,11 @@ header{
     height: 25%;
     flex-direction: column;
     justify-content: end;
+}
+
+h2{
+    font-family: Playfair Display, serif;
+    font-size: 42px;
 }
 
 h1{
@@ -122,6 +126,7 @@ h1{
 .nav-header>ul>li>a:link, .nav-header>ul>li>a:visited, .slogan a{
     color: #FFEDDF;
     text-decoration: none;
+    font-size: 16px;
     padding-bottom: 3px;
     border-bottom: 2px solid transparent;
     transition: border-bottom .2s;
@@ -137,4 +142,80 @@ h1{
 
 .coffee{
     background-color: #FFEDDF;
+    padding: 50px 0;
+}
+
+.top-coffee{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.top-coffee span{
+    color: #82533B;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.top-coffee p{
+    width: 40%;
+    font-size: 16px;
+    line-height: 25px;
+    letter-spacing: 1px;
+    font-weight: 400;
+    text-align: justify;
+}
+
+.bottom-coffee{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 60px;
+    padding: 0 60px;
+}
+
+.bottom-coffee>a:link, .bottom-coffee>a:visited{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+
+    flex-basis: 470px;
+    flex-grow: 1;
+    background-image: url(../img/teste2.png);
+    background-size: cover;
+    background-position: center;
+    filter: brightness(.9);
+    width: 25%;
+    height: 700px;
+
+    text-decoration: none;
+    color: #FFEEE0;
+    font-weight: 700;
+    font-size: 24px;
+    padding: 15px;
+    border-radius: 5px;
+    transition: .5s;
+}
+
+.bottom-coffee>a:hover, .bottom-coffee>a:active{
+    filter: brightness(1);
+    color: #492716;
+}
+
+.name-coffee{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.name-coffee>h3{
+    font-family: Playfair Display, serif;
+}
+
+.name-coffee>span{
+    font-size: 32px;
 }
