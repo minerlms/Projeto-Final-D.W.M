@@ -73,7 +73,7 @@ button {
 
 .sobretitulo {
   display: block;
-  margin-bottom: 4px;
+  margin-bottom: 14px;
   font: 700 11px/16px "Plus Jakarta Sans", sans-serif;
   letter-spacing: 1px;
   text-transform: uppercase;
@@ -97,6 +97,7 @@ button {
 
 .paragrafo {
   color: #51443f;
+  margin-top: 20px;
 }
 
 .paragrafo-margem {
@@ -265,18 +266,6 @@ button {
   transition: 0.3s;
 }
 
-.seta:hover {
-  background: #fff8f5;
-}
-
-.seta-esq {
-  left: 12px;
-}
-
-.seta-dir {
-  right: 12px;
-}
-
 .pontos {
   position: absolute;
   left: 0;
@@ -315,8 +304,6 @@ button {
 }
 
 .membro {
-  position: relative;
-  z-index: 10;
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -327,12 +314,6 @@ button {
   transition: 0.5s;
 }
 
-.membro:hover {
-  z-index: 40;
-  box-shadow: 0 2px 4px #999999;
-  transform: translateY(-4px) scale(1.05);
-}
-
 .membro-fotos {
   position: relative;
   width: 100%;
@@ -341,69 +322,24 @@ button {
   background: #f7e5d7;
 }
 
-.foto-retrato,
-.foto-acao {
+.foto-retrato {
   position: absolute;
-  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: 0.5s;
 }
 
-.foto-acao {
-  opacity: 0;
-}
-
-.membro:hover .foto-retrato {
-  opacity: 0;
-}
-
-.membro:hover .foto-acao {
-  opacity: 1;
-  transform: scale(1.05);
-}
-
-.membro-sombra {
-  position: absolute;
-  inset: 0;
-  background: rgba(48, 19, 4, 0.7);
-  opacity: 0;
-  transition: opacity 0.5s;
-}
-
-.membro:hover .membro-sombra {
-  opacity: 1;
-}
-
-.membro-acao,
 .membro-cargo {
   position: absolute;
   bottom: 8px;
   padding: 4px 10px;
   border-radius: 2px;
+  right: 8px;
   background: #492716;
+  box-shadow: 0 2px 4px #cccccc;
   color: #ffeee0;
   font: 700 11px/16px "Plus Jakarta Sans", sans-serif;
-  letter-spacing: 1px;
-}
-
-.membro-acao {
-  left: 8px;
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  opacity: 0;
-  transition: opacity 0.3s;
-}
-
-.membro:hover .membro-acao {
-  opacity: 1;
-}
-
-.membro-cargo {
-  right: 8px;
-  box-shadow: 0 2px 4px #cccccc;
+  letter-spacing: 1.2px;
 }
 
 .tom-medio {
@@ -420,10 +356,6 @@ button {
   transition: background-color 0.3s;
 }
 
-.membro:hover .membro-corpo {
-  background: #fff8f5;
-}
-
 .membro-topo {
   display: flex;
   align-items: center;
@@ -435,20 +367,6 @@ button {
   font: 500 22px/28px "Playfair Display", serif;
   color: #301304;
   transition: color 0.15s;
-}
-
-.membro:hover .membro-nome {
-  color: #82533b;
-}
-
-.membro-seta {
-  font-size: 20px;
-  color: #82533b;
-  transition: transform 0.3s;
-}
-
-.membro:hover .membro-seta {
-  transform: rotate(45deg);
 }
 
 .membro-funcao {
@@ -473,8 +391,7 @@ button {
   transition: all 0.5s;
 }
 
-.membro:hover .bio,
-.membro.aberto .bio {
+.membro:hover .bio {
   max-height: 384px;
   opacity: 1;
 }
@@ -518,7 +435,7 @@ button {
   flex-direction: column;
   justify-content: space-between;
   gap: 16px;
-  margin-bottom: 40px;
+  margin-bottom: 30px;
 }
 
 .ambiente-texto {
@@ -540,7 +457,7 @@ button {
   border-radius: 4px;
   background: #fff8f5;
   color: #301304;
-  font: 700 11px/16px "Plus Jakarta Sans", sans-serif;
+  font: 700 12px/20px "Plus Jakarta Sans", sans-serif;
   letter-spacing: 1px;
 }
 
@@ -622,6 +539,7 @@ button {
   display: flex;
   flex-direction: column;
   gap: 16px;
+  margin-top: 12px;
   margin-bottom: 24px;
 }
 
@@ -680,14 +598,6 @@ button {
 .contato-horario {
   font-weight: 500;
   color: #301304;
-}
-
-.contato-obs {
-  display: block;
-  margin-top: 2px;
-  font: 400 13px/20px "Plus Jakarta Sans", sans-serif;
-  letter-spacing: 0px;
-  color: #51443f;
 }
 
 .contato-visual {
