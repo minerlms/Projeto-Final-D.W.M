@@ -4,17 +4,11 @@
 <head>
   <meta charset="utf-8" />
   <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-  <meta content="web_standard" name="shell-type" />
-  <title>Grão &amp; Afeto Café</title>
+  <title>Expresso Valença Café</title>
   <link href="https://fonts.googleapis.com" rel="preconnect" />
   <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
   <link
     href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap"
-    rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
-    rel="stylesheet" />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
     rel="stylesheet" />
   <link href="style.css" rel="stylesheet" />
   <script src="script.js" defer></script>
@@ -23,49 +17,46 @@
 <body>
   <main>
     <div class="pagina">
-      <!-- 5. SEÇÃO REDES SOCIAIS COM CARROSSEL DINÂMICO -->
       <section class="secao secao-creme">
         <div class="redes-grade">
-          <!-- Carrossel Dinâmico de Fotos (Lado Esquerdo 7 cols) -->
           <div class="redes-fotos">
             <div class="carrossel">
-              <!-- Slide Container -->
               <div class="slides">
                 <div class="slide ativo">
                   <img class="foto" src="/images/carrosel/carrosel-01.jpg" />
                   <div class="legenda">
                     <span class="legenda-texto">Cisne em latte art matinal</span>
-                    <span class="material-symbols-outlined ico-18">favorite</span>
+                    <ion-icon name="heart"></ion-icon>
                   </div>
                 </div>
                 <div class="slide">
                   <img class="foto" src="/images/carrosel/carrosel-02.jpg" />
                   <div class="legenda">
                     <span class="legenda-texto">Fornada das 08h saindo quente</span>
-                    <span class="material-symbols-outlined ico-18">favorite</span>
+                    <ion-icon name="heart"></ion-icon>
                   </div>
                 </div>
                 <div class="slide">
                   <img class="foto" src="/images/carrosel/carrosel-03.jpg" />
                   <div class="legenda">
                     <span class="legenda-texto">Mesa de cupping do novo microlote</span>
-                    <span class="material-symbols-outlined ico-18">favorite</span>
+                    <ion-icon name="heart"></ion-icon>
                   </div>
                 </div>
                 <div class="slide">
                   <img class="foto" src="/images/carrosel/carrosel-04.jpg" />
                   <div class="legenda">
                     <span class="legenda-texto">Encontros que aquecem a alma</span>
-                    <span class="material-symbols-outlined ico-18">favorite</span>
+                    <ion-icon name="heart"></ion-icon>
                   </div>
                 </div>
               </div>
 
               <button class="seta seta-esq" id="ant" type="button">
-                <span class="material-symbols-outlined ico-20">chevron_left</span>
+                <ion-icon name="chevron-back-outline"></ion-icon>
               </button>
               <button class="seta seta-dir" id="prox" type="button">
-                <span class="material-symbols-outlined ico-20">chevron_right</span>
+                <ion-icon name="chevron-forward-outline"></ion-icon>
               </button>
 
               <div class="pontos">
@@ -79,25 +70,23 @@
 
           <div class="redes-texto">
             <div class="selo">
-              <span class="material-symbols-outlined ico-16">photo_camera</span>
+              <ion-icon name="camera-outline" class="icon-camera-selo"></ion-icon>
               <span>Comunidade &amp; Bastidores</span>
             </div>
-            <h2 class="titulo titulo-redes">Siga o @graoeafetocafe</h2>
+            <h2 class="titulo titulo-redes">Siga o @cafevalença</h2>
             <p class="paragrafo paragrafo-margem">
               Acompanhe diariamente nossos bastidores: o som da torrefação às
               terças-feiras, os testes da pâtisserie, lançamentos sazonais e o
               afeto compartilhado em cada detalhe.
             </p>
-            <a class="btn btn-insta" href="https://instagram.com/graoeafetocafe" rel="noopener noreferrer"
-              target="_blank">
-              <span class="material-symbols-outlined ico-20">photo_camera</span>
+            <a class="btn btn-insta" href="https://instagram.com/cafevalença" rel="noopener noreferrer" target="_blank">
+              <ion-icon name="camera-outline" class="icon-camera-instagram"></ion-icon>
               <span>Acesse nosso Instagram</span>
             </a>
           </div>
         </div>
       </section>
 
-      <!-- 7 & 8. SEÇÃO EQUIPE COM EXPANSÃO IN-PLACE INTERATIVA -->
       <section class="secao secao-claro" id="equipe">
         <div class="conteudo">
           <div class="equipe-cabecalho">
@@ -121,17 +110,14 @@
                     <h3 class="membro-nome">Clara Silveira</h3>
                   </div>
                   <span class="membro-funcao">Mestre de Torra &amp; Sócia</span>
-                  <div class="bio">
-                    <p class="bio-frase">
-                      "Acredito que o café é a ponte mais calorosa entre a
-                      terra viva e a alma de quem busca acolhimento."
-                    </p>
-                  </div>
+                  <p class="bio-frase">
+                    "Acredito que o café é a ponte mais calorosa entre a
+                    terra viva e a alma de quem busca acolhimento."
+                  </p>
                 </div>
               </div>
             </div>
 
-            <!-- membro 2 -->
             <div class="membro">
               <div class="membro-fotos">
                 <img class="foto-retrato" src="/images/equipe/equipe-02.jpg" />
@@ -143,17 +129,14 @@
                     <h3 class="membro-nome">Lucas Moretti</h3>
                   </div>
                   <span class="membro-funcao">Head Barista &amp; Latte Art</span>
-                  <div class="bio">
-                    <p class="bio-frase">
-                      "Desenhar sobre a crema é a minha poesia diária entregue
-                      diretamente nas suas mãos."
-                    </p>
-                  </div>
+                  <p class="bio-frase">
+                    "Desenhar sobre a crema é a minha poesia diária entregue
+                    diretamente nas suas mãos."
+                  </p>
                 </div>
               </div>
             </div>
 
-            <!-- membro 3-->
             <div class="membro">
               <div class="membro-fotos">
                 <img class="foto-retrato" src="/images/equipe/equipe-03.jpg" />
@@ -164,16 +147,13 @@
                   <h3 class="membro-nome">Sofia Andrade</h3>
                 </div>
                 <span class="membro-funcao">Chef Pâtissière &amp; Afeto</span>
-                <div class="bio">
-                  <p class="bio-frase">
-                    "O doce não deve mascarar o café, mas dançar com ele em
-                    perfeita cumplicidade gastronômica."
-                  </p>
-                </div>
+                <p class="bio-frase">
+                  "O doce não deve mascarar o café, mas dançar com ele em
+                  perfeita cumplicidade gastronômica."
+                </p>
               </div>
             </div>
 
-            <!-- membro 4 -->
             <div class="membro">
               <div class="membro-fotos">
                 <img class="foto-retrato" src="/images/equipe/equipe-04.jpg" />
@@ -184,19 +164,16 @@
                   <h3 class="membro-nome">Thiago Ramos</h3>
                 </div>
                 <span class="membro-funcao">Barista &amp; Métodos Manuais</span>
-                <div class="bio">
-                  <p class="bio-frase">
-                    "Não preparamos apenas uma infusão; convidamos as
-                    pessoas a desacelerarem o tempo."
-                  </p>
-                </div>
+                <p class="bio-frase">
+                  "Não preparamos apenas uma infusão; convidamos as
+                  pessoas a desacelerarem o tempo."
+                </p>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- seção 9 mosaico -->
       <section class="secao secao-creme" id="ambiente">
         <div class="conteudo">
           <div class="ambiente-topo">
@@ -229,45 +206,36 @@
           </div>
           <div class="mosaico">
             <div class="mosaico-item mosaico-largo">
-              <img class="mosaico-foto"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaxT1vY_i9E8Kei2PK8cJD2aAy0FJho3d7wCw8BC9MKFe_kEQCFxrLGGWa-sOzNVEh1MWDuJo7SP3u5EoGv2z8tRqAhynFx1oLut5wZfdZgnv6up4YfwntkIlLmrdle2yENedlPa-xC0-b8ebgdgo73mue3MMbJgZWRtKeZj9kT_rtrEdi7aB5rTpOLJlKYU6QZ8n3NMGPpXJUsRgPo9YCOrdjIqKPsJAWthSreZ4" />
+              <img class="mosaico-foto" src="/images/mosaico/balcao.jpg" />
               <div class="mosaico-legenda">
                 <span class="mosaico-rotulo">O Balcão</span>
                 <span class="mosaico-titulo">Madeira nobre de reuso &amp; iluminação dourada
                   acolhedora</span>
               </div>
             </div>
-            <!-- Imagem Poltronas Mezanino -->
             <div class="mosaico-item mosaico-alto">
-              <img class="mosaico-foto"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC04PdL9CErO3FldRiEzz9aBV2Pzo1EJ4kQ9KkXniy1IlpJYruNvubizq7HZBs16nMIbSh3MormiPW5IfHnOmi0hBHjw_a1ggdMHOXF46IAxTMiUVJsveapKxJLixDFlMmbYVVGAHsNm0XjYb3apc37_umgAe_KqwDr8rpIH2WSwVKMCWa1ydfhK0jJV7p0uIgEBfvE1abW6u00XiyhHZvpQr-J3gLrhfWeLtPKuU" />
+              <img class="mosaico-foto" src="/images/mosaico/espaço-leitura.jpg" />
               <div class="mosaico-legenda">
                 <span class="mosaico-rotulo">Espaço Leitura</span>
                 <span class="mosaico-titulo">Poltronas e silêncio produtivo</span>
               </div>
             </div>
-            <!-- Imagem Varanda Pet -->
             <div class="mosaico-item mosaico-baixo">
-              <img class="mosaico-foto"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8U4DEinNNCX-AbaWVZalnpdqsoqE6ZrGtGx1DumPuohhZTC1F51o9TmOnEUv0RRvxmpjllEU4W6rYbKgA4BGdlqE5RbqF4rLikDjZv1ERvFeLwuufKMYerZG4MKBANgEAK4oWQWCfS97w-KgdNCmFdoAxGJu4O4ql5uQDYg6Xt7XgjvbZ-rGRI-6QAXbi8ZILJlZUlrwwQ6cy4XmojtFYRxijFDqiK1slz5hQudA" />
+              <img class="mosaico-foto" src="/images/mosaico/varanda-aberta.jpg" />
               <div class="mosaico-legenda">
                 <span class="mosaico-rotulo">Varanda Aberta</span>
                 <span class="mosaico-titulo">Jardim exterior &amp; Pet friendly</span>
               </div>
             </div>
-            <!-- Imagem Detalhe Arquitetura & Plantas -->
             <div class="mosaico-item mosaico-baixo">
-              <img class="mosaico-foto"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdSvRM-Pk1Y6JA48Nb5z4MI0MD9CUcC-UO6etqW8LQ4ze9hSgrwHynsamsyoFxmq6RKjgxUSvT24K4fbxctJ-1fN2Nwh-Nx6CO3RG8capKK6sdTX0klPd891x-3jE0gQP-PytiOe09oMW7qrUeXJOojyS_N5AV6DWjUz3cXoLN3nuxKrLGCxGX2OI3ZB7E60HYukONBebxWqoX_ffOGcYjazKbWJUYsNN8eSoKrjQ" />
+              <img class="mosaico-foto" src="/images/mosaico/design-biofilico.jpg" />
               <div class="mosaico-legenda">
                 <span class="mosaico-rotulo">Design Biofílico</span>
                 <span class="mosaico-titulo">Plantas naturais &amp; texturas orgânicas</span>
               </div>
             </div>
-            <!-- Imagem Mezanino Coworking -->
             <div class="mosaico-item mosaico-baixo">
-              <img class="mosaico-foto"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRBkOsNHKDCNFUvSj6wi2zELd1WTZoUx2tK53iDJMZdluekp6c4Veo4NVLJXBMosG53_niHImggAtbD_r58A9e8IHc9LsBm5l6_vZNduto4aCkwLHYLecbqprH7B3ptzDahQReyezN3Pdz8vKslGFxV-z-nnIgSEYsblxM9mGsluRzf7xUClrRMfLAAg7hpbV_hHS5kl-bVixU6kv9-ShEKhpr9ntqndYfRnqtNvg" />
+              <img class="mosaico-foto" src="/images/mosaico/mezanino-foco.jpg" />
               <div class="mosaico-legenda">
                 <span class="mosaico-rotulo">Mezanino Foco</span>
                 <span class="mosaico-titulo">Conectividade &amp; Trabalho remoto</span>
@@ -277,7 +245,6 @@
         </div>
       </section>
 
-      <!-- seção 10 contato e localização -->
       <section class="secao secao-claro" id="contato">
         <div class="conteudo">
           <div class="contato-grade">
@@ -291,73 +258,68 @@
                   <a class="contato-item contato-link" href="https://wa.me/5511987654321" rel="noopener noreferrer"
                     target="_blank">
                     <div class="contato-icone">
-                      <span class="material-symbols-outlined ico-20">chat</span>
+                      <ion-icon name="call-outline" class="icons-contato"></ion-icon>
                     </div>
                     <div>
                       <span class="contato-rotulo">WhatsApp / Telefone</span>
-                      <span class="contato-destaque">(11) 98765-4321</span>
+                      <span class="contato-destaque">(11) 55555-5555</span>
                     </div>
                   </a>
-                  <!-- E-mail -->
                   <a class="contato-item contato-link" href="mailto:contato@graoeafeto.com.br">
                     <div class="contato-icone">
-                      <span class="material-symbols-outlined ico-20">mail</span>
+                      <ion-icon name="mail-outline" class="icons-contato"></ion-icon>
                     </div>
                     <div>
                       <span class="contato-rotulo">E-mail de Contato</span>
-                      <span class="contato-destaque">contato@graoeafeto.com.br</span>
+                      <span class="contato-destaque">contato@expressovalença.com.br</span>
                     </div>
                   </a>
-                  <!-- Horários -->
                   <div class="contato-item">
                     <div class="contato-icone">
-                      <span class="material-symbols-outlined ico-20">schedule</span>
+                      <ion-icon name="time-outline" class="icons-contato"></ion-icon>
                     </div>
                     <div>
                       <span class="contato-rotulo">Horário de Funcionamento</span>
-                      <span class="contato-horario">Terça a Domingo: 08h00 às 20h00</span>                     
-                      </div>
+                      <span class="contato-horario">Terça a Domingo: 08h00 às 20h00</span>
                     </div>
-                    <!-- Endereço -->
-                    <div class="contato-item">
-                      <div class="contato-icone">
-                        <ion-icon name="location-outline"></ion-icon>
-                      </div>
-                      <div>
-                        <span class="contato-rotulo">Localização</span>
-                        <span class="contato-endereco">Rua das Camélias, 142 - Jardins, São Paulo - SP,
-                          01410-000</span>
-                      </div>
+                  </div>
+                  <div class="contato-item">
+                    <div class="contato-icone">
+                      <ion-icon name="location-outline" class="icons-contato"></ion-icon>
                     </div>
+                    <div>
+                      <span class="contato-rotulo">Localização</span>
+                      <span class="contato-endereco">Alameda dos Aromas, 420 - Jardins, </span>
+                      <br>
+                      <span class="contato-endereco">São Paulo - SP, 01410-000</span>
+                    </div>
+                  </div>
                 </div>
               </div>
-              <a class="btn btn-largo" href="https://maps.google.com/?q=Rua+das+Camelias+142+Jardins+Sao+Paulo"
+              <a class="btn btn-largo" href="https://www.google.com/maps/search/?api=1&query=Jardins+S%C3%A3o+Paulo+SP"
                 rel="noopener noreferrer" target="_blank">
-                <span class="material-symbols-outlined ico-20">map</span>
+                <ion-icon name="map-outline" class="icon-mapa"></ion-icon>
                 <span>Ver no Google Maps</span>
               </a>
             </div>
-            <!-- Mapa Estilizado & Foto Fachada (7 cols) -->
             <div class="contato-visual">
-              <!-- Fachada Convidativa -->
               <div class="fachada">
-                <img class="foto"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiwMmU5QZ8UF4nmYFo-sZ49-dnv2a1n5lSasVl4_1ztVtLXY_svCzpTaKIZqHzbZ_I9kxpd9xYiYkKpl1sgC5oTce3wZ2LLz5fYrz1CBXF0RQOhF0_nIdnmLJ3-_hW8m9ZdOQOIEWa43AC6JnRxvIkWaN20txm7AZWTRttRa3zpe7vnn5LaN01sY2fXFI7DF0IsmIffuJHuPvoYQ53MGPqIZfufxpY9l7pOKK0MkI" />
+                <img class="foto" src="/images/geral/fachada-loja.jpg" />
                 <div class="fachada-selo">
-                  <span class="material-symbols-outlined ico-16 ico-destaque">store</span>
+                  <ion-icon name="storefront-outline" class="icon-fachada-selo"></ion-icon>
                   <span>Fachada Jardins</span>
                 </div>
               </div>
-              <!-- Componente de Mapa Obrigatório via data-location -->
-              <div class="mapa" data-location="Rua das Camelias 142 Jardins Sao Paulo SP">
+
+              <div class="mapa" data-location="Alameda dos Aromas 420 Jardins São Paulo SP">
+                <iframe class="mapa-iframe" src="https://www.google.com/maps?q=Jardins+S%C3%A3o+Paulo+SP&output=embed"
+                  allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
+                </iframe>
                 <div class="mapa-veu"></div>
                 <div class="mapa-cartao">
-                  <ion-icon name="location-outline"></ion-icon>
+                  <ion-icon name="cafe-outline" class="icon-cafe-mapa"></ion-icon>
                   <div>
-                    <p class="mapa-nome">Grão &amp; Afeto Café</p>
-                    <p class="mapa-endereco">
-                      Rua das Camélias, 142 - Jardins
-                    </p>
+                    <p class="mapa-nome">Expresso Valença Café</p>
                   </div>
                 </div>
               </div>

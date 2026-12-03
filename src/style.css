@@ -1,9 +1,3 @@
-/* ==========================================================
-   style.css — Grão & Afeto Café (seções 5, 7 & 8, 9 e 10)
-   ========================================================== */
-
-/* ---------- Cores, fontes e medidas ---------- */
-/* ---------- Base ---------- */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -43,7 +37,6 @@ button {
   display: none;
 }
 
-/* ---------- Blocos reutilizáveis ---------- */
 .pagina {
   display: flex;
   flex-direction: column;
@@ -111,30 +104,6 @@ button {
   object-fit: cover;
 }
 
-.ico-15 {
-  font-size: 15px;
-}
-
-.ico-16 {
-  font-size: 16px;
-}
-
-.ico-18 {
-  font-size: 18px;
-}
-
-.ico-20 {
-  font-size: 20px;
-}
-
-.ico-22 {
-  font-size: 22px;
-}
-
-.ico-destaque {
-  color: #82533b;
-}
-
 .btn {
   display: inline-flex;
   align-items: center;
@@ -166,7 +135,6 @@ button {
   width: 100%;
 }
 
-/* ---------- SEÇÃO 5 — Redes sociais (carrossel) ---------- */
 .redes-grade {
   display: grid;
   grid-template-columns: 1fr;
@@ -200,6 +168,31 @@ button {
   font: 700 11px/16px "Plus Jakarta Sans", sans-serif;
   letter-spacing: 1px;
   text-transform: uppercase;
+}
+
+.icon-camera-selo {
+  font-size: 20px;
+}
+
+.icon-camera-instagram {
+  font-size: 24px;
+}
+
+.icon-fachada-selo {
+  font-size: 20px;
+}
+
+.icon-mapa {
+  font-size: 20px;
+  margin-right: 2px;
+}
+
+.icon-cafe-mapa {
+  font-size: 20px;
+}
+
+.icons-contato {
+  font-size: 20px;
 }
 
 .carrossel {
@@ -243,6 +236,7 @@ button {
   border-radius: 4px;
   background: rgba(48, 19, 4, 0.6);
   color: #ffeee0;
+  font-size: 16px;
 }
 
 .legenda-texto {
@@ -264,6 +258,14 @@ button {
   color: #301304;
   box-shadow: 0 2px 4px #cccccc;
   transition: 0.3s;
+}
+
+.seta-esq {
+  left: 12px;
+}
+
+.seta-dir {
+  right: 12px;
 }
 
 .pontos {
@@ -290,7 +292,6 @@ button {
   background: #ffeee0;
 }
 
-/* ---------- SEÇÕES 7 e 8 — Equipe (expansão in-place) ---------- */
 .equipe-cabecalho {
   max-width: 672px;
   margin: 0 auto 40px;
@@ -310,8 +311,6 @@ button {
   border-radius: 4px;
   background: #fdebdd;
   box-shadow: 0 2px 4px #cccccc;
-  cursor: pointer;
-  transition: 0.5s;
 }
 
 .membro-fotos {
@@ -347,13 +346,8 @@ button {
 }
 
 .membro-corpo {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  justify-content: space-between;
   padding: 16px;
-  background: #fdebdd;
-  transition: background-color 0.3s;
+  height: 180px;
 }
 
 .membro-topo {
@@ -366,7 +360,6 @@ button {
 .membro-nome {
   font: 500 22px/28px "Playfair Display", serif;
   color: #301304;
-  transition: color 0.15s;
 }
 
 .membro-funcao {
@@ -377,59 +370,14 @@ button {
   color: #82533b;
 }
 
-.bio {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  max-height: 0;
-  margin-top: 4px;
-  padding-top: 4px;
-  overflow: hidden;
-  border-top: 1px solid rgba(241, 223, 210, 0.2);
-  color: #51443f;
-  opacity: 0;
-  transition: all 0.5s;
-}
-
-.membro:hover .bio {
-  max-height: 384px;
-  opacity: 1;
-}
-
-.bio-linha {
-  font: 400 13px/20px "Plus Jakarta Sans", sans-serif;
-  letter-spacing: 0px;
-}
-
-.rotulo {
-  font-weight: 600;
-  color: #301304;
-}
-
 .bio-frase {
-  padding-top: 4px;
+  padding-top: 24px;
   font: italic 400 13px/20px "Plus Jakarta Sans", sans-serif;
   letter-spacing: 0px;
   color: #301304;
+  font-weight: 600;
 }
 
-.membro-dica {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  margin-top: 8px;
-  padding-top: 4px;
-  border-top: 1px solid rgba(241, 223, 210, 0.2);
-  color: #82533b;
-  font: 700 11px/16px "Plus Jakarta Sans", sans-serif;
-  letter-spacing: 1px;
-}
-
-.membro:hover .membro-dica {
-  display: none;
-}
-
-/* ---------- SEÇÃO 9 — Nosso ambiente (mosaico) ---------- */
 .ambiente-topo {
   display: flex;
   flex-direction: column;
@@ -517,7 +465,6 @@ button {
   color: #ffeee0;
 }
 
-/* ---------- SEÇÃO 10 — Contato e mapa ---------- */
 .contato-grade {
   display: grid;
   grid-template-columns: 1fr;
@@ -638,8 +585,13 @@ button {
   height: 256px;
   overflow: hidden;
   border-radius: 4px;
-  background: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD6hvqKqCU6KEsDjLVMYAiJpuiKLLdDmyhS44exuiBKJyItp9s3-cfOGiiOVFQ8txpPnuxYRkDC_sjyzJplN9sI5nSXAh5lqDQAp833A69M0lrTSI9GXfmhgzrWJwJp-o23jsZAJztBlIpSnBuqKyF4d9sT2So8aoaeFgMZU5dl_uWb0qdAaJukbZN3og8n7Wa5BmB7A6Axbk5ea7hBFu7RyRUlkVvDtPqaavtVyGQ") center / cover;
   box-shadow: 0 2px 4px #cccccc;
+}
+
+.mapa-iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
 }
 
 .mapa-veu {
@@ -651,30 +603,27 @@ button {
 
 .mapa-cartao {
   position: absolute;
-  left: 16px;
-  bottom: 16px;
+  left: 8px;
+  top: 8px;
   display: flex;
   align-items: center;
-  gap: 4px;
-  padding: 10px 16px;
+  gap: 6px;
+  padding: 6px 12px;
   border-radius: 4px;
-  background: rgba(255, 248, 245, 0.95);
-  box-shadow: 0 2px 4px #cccccc;
+  background: rgba(255, 248, 245, 0.9);
+  color: #301304;
+  font: 700 11px/16px "Plus Jakarta Sans", sans-serif;
+  letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
 .mapa-nome {
-  font: 600 18px/23px "Plus Jakarta Sans", sans-serif;
-  letter-spacing: 0px;
+  font: 700 11px/16px "Plus Jakarta Sans", sans-serif;
+  letter-spacing: 1px;
   color: #301304;
+  text-transform: uppercase;
 }
 
-.mapa-endereco {
-  font: 400 13px/20px "Plus Jakarta Sans", sans-serif;
-  letter-spacing: 0px;
-  color: #51443f;
-}
-
-/* ---------- Telas maiores ---------- */
 @media (min-width: 640px) {
   .carrossel {
     height: 384px;
