@@ -3,29 +3,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="resources/css/styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
-    <title> Expresso Valença | Cafeteria </title>
+    <script src="resources/js/scripts.js" defer></script>
+    <title>Espresso Valença Café</title>
 </head>
 <body>
-    <div class="container">
+    <div class="site-container" id="topo">
         <header>
-            <nav class="nav-header">
-                <figure class="logo">
-                    <img src="resources/img/teste2.png" alt="Logo da Cafeteria Sem Nome">
-                </figure>
-                <ul>
-                    <li><a href="">Cafés &amp; Lanches</a></li>
-                    <li><a href="">Métodos de Preparo</a></li>
-                    <li><a href="">Ambiente</a></li>
-                    <li><a href="">Equipe</a></li>
-                    <li><a href="">Nome da Cafeteria</a></li>
-                    <li><a href="">Contato</a></li>
-                </ul>
-            </nav>
+            <nav class="navbar navbar-expand-lg nav-header">
+                <div class="container-fluid">
+                    <a class="navbar-brand logo" href="#topo">
+                        <img src="resources/img/logo_espresso_valenca.png"
+                            alt="Logo da Espresso Valença Café">
+                    </a>
+                    <button class="navbar-toggler" type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#menu"
+                            aria-controls="menu"
+                            aria-expanded="false"
+                            aria-label="Abrir menu de navegação">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
 
+                    <div class="collapse navbar-collapse" id="menu">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="#coffees">Cafés &amp; Lanches</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#metodos">Métodos de Preparo</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#ambiente">Ambiente</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#equipe">Equipe</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="sobre_nos.html">Espresso Valença</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="formulario.html">Contato</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
             <div class="slogan">
                 <div class="tags-top">
                     <span>
@@ -33,7 +60,7 @@
                         100% Arábica Selecionado
                     </span>
                     <span>
-                        <ion-icon name="flame-outline"></ion-icon></ion-icon>
+                        <ion-icon name="flame-outline"></ion-icon>
                         Torra Fresca Semanal
                     </span>
                     <span>
@@ -44,7 +71,7 @@
                 <h1>Onde cada grão conta uma história e cada xícara abraça você.</h1>
                 <p>Cafés especiais cultivados em terroir de altitude e colhidos a mão. Da nossa microtorrefação artesanal aos métodos meticulosos e à doçura da confeitaria fresca feita todos os dias.</p>
                 <div class="slogan-btn">
-                    <a href="">
+                    <a href="sobre_nos.html" class="btn-slogan">
                         <ion-icon name="book-outline"></ion-icon>
                         Nossa História
                     </a>
@@ -52,51 +79,583 @@
             </div>
         </header>
 
-        <section class="coffee">
-            <div class="top-coffee">
-                <div>
-                    <span>Nossa Carta Autoral</span>
-                    <h2>Nossa Seleção de Cafés Especiais</h2>
-                </div>   
-                <p>Cada xícara traduz um terroir único. Conheça as notas aromáticas, altitude de colheita e métodos recomendados.</p>
+        <section class="coffee" id="coffees">
+            <div class="coffes">
+                <div class="top-coffee">
+                    <div>
+                        <span>Nossa Carta Autoral</span>
+                        <h2>Nossa Seleção de Cafés Especiais</h2>
+                    </div>   
+                    <p>Cada xícara traduz um terroir único. Conheça as notas aromáticas, altitude de colheita e métodos recomendados.</p>
+                </div>
+                <div class="bottom-coffee">
+                    <a class="espresso" href="#espressoModal" data-bs-toggle="modal" data-bs-target="#espressoModal">
+                        <div class="name-coffee">
+                            <h3>Espresso Blend da Casa</h3>
+                            <span>&#43;</span>
+                        </div>
+                    </a>
+                    <a class="catuai" href="#catuaiModal" data-bs-toggle="modal" data-bs-target="#catuaiModal">
+                        <div class="name-coffee">
+                            <h3>Catuaí Amarelo Vulcânico</h3>
+                            <span>&#43;</span>
+                        </div>
+                    </a>
+                    <a class="bourbon" href="#bourbonModal" data-bs-toggle="modal" data-bs-target="#bourbonModal">
+                        <div class="name-coffee">
+                            <h3>Bourbon Vermelho da Mantiqueira</h3>
+                            <span>&#43;</span>
+                        </div>
+                    </a>
+                    <a class="icatu" href="#icatuModal" data-bs-toggle="modal" data-bs-target="#icatuModal">
+                        <div class="name-coffee">
+                            <h3>Icatu Floral & Mel</h3>
+                            <span>&#43;</span>
+                        </div>
+                    </a>
+                    <a class="latte" href="#latteModal" data-bs-toggle="modal" data-bs-target="#latteModal">
+                        <div class="name-coffee">
+                            <h3>Latte Caramelo Artesanal</h3>
+                            <span>&#43;</span>
+                        </div>
+                    </a>
+                    <a class="cold-brew" href="#brewModal" data-bs-toggle="modal" data-bs-target="#brewModal">
+                        <div class="name-coffee">
+                            <h3>Cold Brew Frutado</h3>
+                            <span>&#43;</span>
+                        </div>
+                    </a>
+                </div>
             </div>
-            <div class="bottom-coffee">
-                <a href="">
-                    <div class="name-coffee">
-                        <h3>Expresso Blend da Casa</h3>
-                        <span>&#43;</span>
+        </section>
+
+        <section class="menu" id="menu-snacks">
+            <div class="menu-topo">
+                <span class="menu-etiqueta">Pâtisserie & fornada fresca</span>
+                <h2>Doces & Salgados Artesanais</h2>
+                <p>
+                    Receitas de fermentação lenta e confeitaria francesa elaboradas na nossa cozinha para harmonizar com cada grão
+                </p>
+            </div>
+            <div class="menu-grid">
+                <article class="item-menu">
+                    <img src="resources/img/snacks/cheesecake_frutas.png" alt="Cheesecake de frutas vermelhas com calda rústica">
+                    <details>
+                        <summary>
+                            <div class="item-titulo">
+                                <h3>Cheesecake de Frutas Vermelhos</h3>
+                                <span>Confeitaria de Origem & Calda Rústica</span>
+                            </div>
+                            <ion-icon name="chevron-down"></ion-icon>
+                        </summary>
+                        <p>O contraste entre a doçura suave do creme, a crocância da base e a acidez fresca das frutas vermelhas é a sua principal característica.</p>
+                    </details>
+                </article>
+
+                <article class="item-menu">
+                    <img src="resources/img/snacks/torta_opera.png" alt="Fatia de torta Ópera de café e ganache">
+                    <details>
+                        <summary>
+                            <div class="item-titulo">
+                                <h3>Torta Ópera de Café & Ganache</h3>
+                                <span>Clássico Francês Autoral</span>
+                            </div>
+                            <ion-icon name="chevron-down"></ion-icon>
+                        </summary>
+                        <p>Camadas de biscuit Joconde, creme de café e ganche de chocolate amargo, finalizando com folha de ouro</p>
+                    </details>
+                </article>
+
+                <article class="item-menu">
+                    <img src="resources/img/snacks/cinnamon_roll.png" alt="Cinnamon roll com glacê quente">
+                    <details>
+                        <summary>
+                            <div class="item-titulo">
+                                <h3>Cinnamon Roll com Glacê Quente</h3>
+                                <span>Clássico Macio & Canela</span>
+                            </div>
+                            <ion-icon name="chevron-down"></ion-icon>
+                        </summary>
+                        <p>Massa macia de fermentação lenta, recheio de canlea pura e glacê servido quentinho na hora.</p>
+                    </details>
+                </article>
+
+                <article class="item-menu">
+                    <img src="resources/img/snacks/croissant_folhado.png" alt="Croaissant folhado com manteiga">
+                    <details>
+                        <summary>
+                            <div class="item-titulo">
+                                <h3>Croaissant Folhado com Manteiga</h3>
+                                <span>Laminação Francesa de 72 horas</span>
+                            </div>
+                            <ion-icon name="chevron-down"></ion-icon>
+                        </summary>
+                        <p>Massa laminada por três dias com manteiga de leite fresco, crocante por fora e alveolada por dentro</p>
+                    </details>
+                </article>
+
+                <article class="item-menu">
+                    <img src="resources/img/snacks/toast_cogumelos.png" alt="Toast de sourdough com cogumelos">
+                    <details>
+                        <summary>
+                            <div class="item-titulo">
+                                <h3>Toast Sourdough com Cogumelos</h3>
+                                <span>Fermentação Natural & Mix de Cogumelos</span>
+                            </div>
+                            <ion-icon name="chevron-down"></ion-icon>
+                        </summary>
+                        <p>Pão de fermentação natural tostado, coberto com mix de cogumelos salteados na manteiga e ervas frescas.</p>
+                    </details>
+                </article>
+
+                <article class="item-menu">
+                    <img src="resources/img/snacks/pao_de_queijo.png" alt="Cesta de pães de queijo canastra">
+                    <details>
+                        <summary>
+                            <div class="item-titulo">
+                                <h3>Pão de Queijo Canastra (Porção)</h3>
+                                <span>Queijo da Serra & Polvilho Caipira</span>
+                            </div>
+                            <ion-icon name="chevron-down"></ion-icon>
+                        </summary>
+                        <p>Porção de pães de queijo feitos com queijo Canastra curado e polvilho azedo, servidos quentes.</p>
+                    </details>
+                </article>
+            </div>
+        </section>
+
+        <section class="metodos" id="metodos">
+
+            <div class="metodos-topo">
+                <div>
+                    <span class="metodos-etiqueta">Ciência & rituais</span>
+                    <h2>Métodos de Preparo</h2>
+                </div>
+                <p>
+                    A mesma semente se transforma através da geometria do filtro, tempo de infusão e granulometria do grão moído na hora.
+                </p>
+            </div>
+
+            <div class="metodos-grid">
+
+                <article class="metodo">
+                    <span class="metodo-icone"><ion-icon name="flower-outline"></ion-icon></span>
+                    <span class="metodo-origem">01 / Japão</span>
+                    <h3>Hario V60</h3>
+                    <p>Extração cônica em papel especial que ressalta acidez brilhante e notas florais delicadas.</p>
+                    <a href="#" class="btn-saiba">Saiba mais</a>
+                </article>
+
+                <article class="metodo">
+                    <span class="metodo-icone"><ion-icon name="hourglass-outline"></ion-icon></span>
+                    <span class="metodo-origem">02 / França</span>
+                    <h3>Prensa Francesa</h3>
+                    <p>Infusão por imersão que preserva os óleos essenciais naturais, gerando corpo potente e cremoso.</p>
+                    <a href="#" class="btn-saiba">Saiba mais</a>
+                </article>
+
+                <article class="metodo">
+                    <span class="metodo-icone"><ion-icon name="contract-outline"></ion-icon></span>
+                    <span class="metodo-origem">03 / EUA</span>
+                    <h3>Aeropress</h3>
+                    <p>Pressão rápida de ar combinada com imersão curta, valorizando doçura pronunciada e versatilidade.</p>
+                    <a href="#" class="btn-saiba">Saiba mais</a>
+                </article>
+
+                <article class="metodo">
+                    <span class="metodo-icone"><ion-icon name="flask-outline"></ion-icon></span>
+                    <span class="metodo-origem">04 / Design</span>
+                    <h3>Chemex</h3>
+                    <p>Design atemporal e filtragem tripla para uma xícara ultra pura, cristalina e sem sedimentos.</p>
+                    <a href="#" class="btn-saiba">Saiba mais</a>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="secao secao-creme">
+            <div class="redes-grade">
+            <div class="redes-fotos">
+                <div class="carrossel">
+                <div class="slides">
+                    <div class="slide ativo">
+                    <img class="foto" src="resources/img/carrosel/carrosel-01.jpg" alt="Servindo Xícara de Café">
+                    <div class="legenda">
+                        <span class="legenda-texto">Cisne em latte art matinal</span>
+                        <ion-icon name="heart"></ion-icon>
                     </div>
-                </a>
-                <a href="">
-                    <div class="name-coffee">
-                        <h3>Catuaí Amarelo Vulcânico</h3>
-                        <span>&#43;</span>
                     </div>
-                </a>
-                <a href="">
-                    <div class="name-coffee">
-                        <h3>Bourbon Vermelho da Mantiqueira</h3>
-                        <span>&#43;</span>
+                    <div class="slide">
+                    <img class="foto" src="resources/img/carrosel/carrosel-02.jpg" alt="Fornada Saindo">
+                    <div class="legenda">
+                        <span class="legenda-texto">Fornada das 08h saindo quente</span>
+                        <ion-icon name="heart"></ion-icon>
                     </div>
-                </a>
-                <a href="">
-                    <div class="name-coffee">
-                        <h3>Icatu Floral & Mel</h3>
-                        <span>&#43;</span>
                     </div>
-                </a>
-                <a href="">
-                    <div class="name-coffee">
-                        <h3>Latte Caramelo Artesanal</h3>
-                        <span>&#43;</span>
+                    <div class="slide">
+                    <img class="foto" src="resources/img/carrosel/carrosel-03.jpg" alt="Mesa de cupping do novo microlote">
+                    <div class="legenda">
+                        <span class="legenda-texto">Mesa de cupping do novo microlote</span>
+                        <ion-icon name="heart"></ion-icon>
                     </div>
-                </a>
-                <a href="">
-                    <div class="name-coffee">
-                        <h3>Cold Brew Frutado</h3>
-                        <span>&#43;</span>
                     </div>
+                    <div class="slide">
+                    <img class="foto" src="resources/img/carrosel/carrosel-04.jpg" alt="Pessoas Conversando">
+                    <div class="legenda">
+                        <span class="legenda-texto">Encontros que aquecem a alma</span>
+                        <ion-icon name="heart"></ion-icon>
+                    </div>
+                    </div>
+                </div>
+
+                <button class="seta seta-esq" id="ant" type="button">
+                    <ion-icon name="chevron-back-outline"></ion-icon>
+                </button>
+                <button class="seta seta-dir" id="prox" type="button">
+                    <ion-icon name="chevron-forward-outline"></ion-icon>
+                </button>
+
+                <div class="pontos">
+                    <button class="ponto ativo"></button>
+                    <button class="ponto"></button>
+                    <button class="ponto"></button>
+                    <button class="ponto"></button>
+                </div>
+                </div>
+            </div>
+
+            <div class="redes-texto">
+                <div class="selo">
+                <ion-icon name="camera-outline" class="icon-camera-selo"></ion-icon>
+                <span>Comunidade &amp; Bastidores</span>
+                </div>
+                <h2 class="titulo titulo-redes">Siga o @cafevalenca</h2>
+                <p class="paragrafo paragrafo-margem">
+                Acompanhe diariamente nossos bastidores: o som da torrefação às
+                terças-feiras, os testes da pâtisserie, lançamentos sazonais e o
+                afeto compartilhado em cada detalhe.
+                </p>
+                <a class="btn btn-insta" href="https://instagram.com/cafevalença" rel="noopener noreferrer" target="_blank">
+                <ion-icon name="camera-outline" class="icon-camera-instagram"></ion-icon>
+                <span>Acesse nosso Instagram</span>
                 </a>
+            </div>
+            </div>
+        </section>
+
+        <section class="depoimentos">
+
+            <div class="depoimentos-topo">
+                <span class="depoimentos-etiqueta">Palavras de quem vive a casa</span>
+                <h2>O que Nossos Visitantes Dizem</h2>
+                <p>
+                    Momentos genuínos registrados por quem transforma o nosso espaço na sua segunda casa.
+                </p>
+            </div>
+
+            <div class="depoimentos-grid">
+
+                <article class="depoimento">
+                    <div class="estrelas" role="img" aria-label="5 de 5 estrelas">
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                    </div>
+                    <blockquote>
+                        "O Espresso com grãos do Sul de Minas mudou minha percepção de café. E o carinho da equipe é inacreditável. Você entra cliente e sai amigo. Já faz parte do meu ritual de sábado."
+                    </blockquote>
+                    <div class="autor">
+                        <img src="vendors/img/pessoa_1.png" alt="Foto de Mariana Vasconcelos">
+                        <div>
+                            <strong>Mariana Vasconcelos</strong>
+                            <span>Arquiteta & Designer</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="depoimento">
+                    <div class="estrelas" role="img" aria-label="5 de 5 estrelas">
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                    </div>
+                    <blockquote>
+                        "Trabalho remoto no mezanino duas vezes na semana. A iluminação natural, as tomadas acessíveis, a playlist suave e aquele pão de queijo da Canastra... Não troco por nenhum coworking."
+                    </blockquote>
+                    <div class="autor">
+                        <img src="vendors/img/pessoa_2.png" alt="Foto de Rafael Montenegro">
+                        <div>
+                            <strong>Rafael Montenegro</strong>
+                            <span>Diretor Criativo</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="depoimento">
+                    <div class="estrelas" role="img" aria-label="5 de 5 estrelas">
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                    </div>
+                    <blockquote>
+                        "A torta Ópera harmonizada com o café na Chemex foi uma das experiências gastronômicas mais elegantes que tive em São Paulo. Tudo feito com afeto genuíno."
+                    </blockquote>
+                    <div class="autor">
+                        <img src="vendors/img/pessoa_3.png" alt="Foto de Dra. Beatriz Lins">
+                        <div>
+                            <strong>Dra. Beatriz Lins</strong>
+                            <span>Médica & Sommelier</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+         <section class="secao secao-claro" id="equipe">
+            <div class="conteudo">
+            <div class="equipe-cabecalho">
+                <span class="sobretitulo">Nossos Artesãos</span>
+                <h2 class="titulo">Pessoas que cuidam!</h2>
+                <p class="paragrafo">
+                Pessoas que cuidam diariamente para tornar o Espresso Valença um local acolhedor cheio de
+                paixão e história em cada detalhe da sua xícara.
+                </p>
+            </div>
+
+            <div class="equipe-grade">
+                <div class="membro">
+                <div class="membro-fotos">
+                    <img class="foto-retrato" src="resources/img/equipe/equipe-01.jpg" alt="Clara Silveira">
+                    <div class="membro-cargo">Fundadora</div>
+                </div>
+                <div class="membro-corpo">
+                    <div>
+                    <div class="membro-topo">
+                        <h3 class="membro-nome">Clara Silveira</h3>
+                    </div>
+                    <span class="membro-funcao">Mestre de Torra &amp; Sócia</span>
+                    <p class="bio-frase">
+                        "Acredito que o café é a ponte mais calorosa entre a
+                        terra viva e a alma de quem busca acolhimento."
+                    </p>
+                    </div>
+                </div>
+                </div>
+
+                <div class="membro">
+                <div class="membro-fotos">
+                    <img class="foto-retrato" src="resources/img/equipe/equipe-02.jpg" alt="Lucas Moretti">
+                    <div class="membro-cargo tom-medio">Head Barista</div>
+                </div>
+                <div class="membro-corpo">
+                    <div>
+                    <div class="membro-topo">
+                        <h3 class="membro-nome">Lucas Moretti</h3>
+                    </div>
+                    <span class="membro-funcao">Head Barista &amp; Latte Art</span>
+                    <p class="bio-frase">
+                        "Desenhar sobre a crema é a minha poesia diária entregue
+                        diretamente nas suas mãos."
+                    </p>
+                    </div>
+                </div>
+                </div>
+
+                <div class="membro">
+                <div class="membro-fotos">
+                    <img class="foto-retrato" src="resources/img/equipe/equipe-03.jpg" alt="Sofia Andrade">
+                    <div class="membro-cargo">Chef Pâtissière</div>
+                </div>
+                <div class="membro-corpo">
+                    <div class="membro-topo">
+                    <h3 class="membro-nome">Sofia Andrade</h3>
+                    </div>
+                    <span class="membro-funcao">Chef Pâtissière &amp; Afeto</span>
+                    <p class="bio-frase">
+                    "O doce não deve mascarar o café, mas dançar com ele em
+                    perfeita cumplicidade gastronômica."
+                    </p>
+                </div>
+                </div>
+
+                <div class="membro">
+                <div class="membro-fotos">
+                    <img class="foto-retrato" src="resources/img/equipe/equipe-04.jpg" alt="Thiago Ramos">
+                    <div class="membro-cargo tom-medio">Curador</div>
+                </div>
+                <div class="membro-corpo">
+                    <div class="membro-topo">
+                    <h3 class="membro-nome">Thiago Ramos</h3>
+                    </div>
+                    <span class="membro-funcao">Barista &amp; Métodos Manuais</span>
+                    <p class="bio-frase">
+                    "Não preparamos apenas uma infusão; convidamos as
+                    pessoas a desacelerarem o tempo."
+                    </p>
+                </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <section class="secao secao-creme" id="ambiente">
+            <div class="conteudo">
+            <div class="ambiente-topo">
+                <div class="ambiente-texto">
+                <span class="sobretitulo">Design &amp; Conforto</span>
+                <h2 class="titulo">
+                    Um Refúgio para Respirar, Trabalhar e Sentir
+                </h2>
+                <p class="paragrafo">
+                    Pensado com arquitetura biofílica, luz natural abundante,
+                    mesas espaçosas equipadas com tomadas, trilha sonora lo-fi e
+                    acústica suave, além de uma varanda totalmente pet friendly
+                    para receber seu melhor amigo.
+                </p>
+                </div>
+                <div class="comodidades">
+                <div class="comodidade">
+                    <ion-icon name="paw"></ion-icon>
+                    <span>Pet Friendly</span>
+                </div>
+                <div class="comodidade">
+                    <ion-icon name="wifi"></ion-icon>
+                    <span>Wi-Fi 500MB</span>
+                </div>
+                <div class="comodidade">
+                    <ion-icon name="power"></ion-icon>
+                    <span>Tomadas em Todas Mesas</span>
+                </div>
+                </div>
+            </div>
+            <div class="mosaico">
+                <div class="mosaico-item mosaico-largo">
+                <img class="mosaico-foto" src="resources/img/mosaico/balcao.jpg" alt="Balcão de Atendimento da Cafeteria">
+                <div class="mosaico-legenda">
+                    <span class="mosaico-rotulo">O Balcão</span>
+                    <span class="mosaico-titulo">Madeira nobre de reuso &amp; iluminação dourada
+                    acolhedora</span>
+                </div>
+                </div>
+                <div class="mosaico-item mosaico-alto">
+                <img class="mosaico-foto" src="resources/img/mosaico/espaço-leitura.jpg" alt="Espaço para Leitura interno da cafeteria">
+                <div class="mosaico-legenda">
+                    <span class="mosaico-rotulo">Espaço Leitura</span>
+                    <span class="mosaico-titulo">Poltronas e silêncio produtivo</span>
+                </div>
+                </div>
+                <div class="mosaico-item mosaico-baixo">
+                <img class="mosaico-foto" src="resources/img/mosaico/varanda-aberta.jpg" alt="Varanda Aberta">
+                <div class="mosaico-legenda">
+                    <span class="mosaico-rotulo">Varanda Aberta</span>
+                    <span class="mosaico-titulo">Jardim exterior &amp; Pet friendly</span>
+                </div>
+                </div>
+                <div class="mosaico-item mosaico-baixo">
+                <img class="mosaico-foto" src="resources/img/mosaico/design-biofilico.jpg" alt="Design Biolifico">
+                <div class="mosaico-legenda">
+                    <span class="mosaico-rotulo">Design Biofílico</span>
+                    <span class="mosaico-titulo">Plantas naturais &amp; texturas orgânicas</span>
+                </div>
+                </div>
+                <div class="mosaico-item mosaico-baixo">
+                <img class="mosaico-foto" src="resources/img/mosaico/mezanino-foco.jpg" alt="Mezanino Interno">
+                <div class="mosaico-legenda">
+                    <span class="mosaico-rotulo">Mezanino Foco</span>
+                    <span class="mosaico-titulo">Conectividade &amp; Trabalho remoto</span>
+                </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <section class="secao secao-claro" id="contato">
+            <div class="conteudo">
+            <div class="contato-grade">
+                <div class="contato-info">
+                <div>
+                    <span class="sobretitulo">Esperamos Por Você</span>
+                    <h2 class="titulo titulo-contato">
+                    Venha Tomar um Café Conosco
+                    </h2>
+                    <div class="contato-lista">
+                    <a class="contato-item contato-link" href="https://wa.me/5511987654321" rel="noopener noreferrer"
+                        target="_blank">
+                        <div class="contato-icone">
+                        <ion-icon name="call-outline" class="icons-contato"></ion-icon>
+                        </div>
+                        <div>
+                        <span class="contato-rotulo">WhatsApp / Telefone</span>
+                        <span class="contato-destaque">(11) 55555-5555</span>
+                        </div>
+                    </a>
+                    <a class="contato-item contato-link" href="mailto:contato@espressovalenca.com.br">
+                        <div class="contato-icone">
+                        <ion-icon name="mail-outline" class="icons-contato"></ion-icon>
+                        </div>
+                        <div>
+                        <span class="contato-rotulo">E-mail de Contato</span>
+                        <span class="contato-destaque">contato@espressovalença.com.br</span>
+                        </div>
+                    </a>
+                    <div class="contato-item">
+                        <div class="contato-icone">
+                        <ion-icon name="time-outline" class="icons-contato"></ion-icon>
+                        </div>
+                        <div>
+                        <span class="contato-rotulo">Horário de Funcionamento</span>
+                        <span class="contato-horario">Terça a Domingo: 08h00 às 20h00</span>
+                        </div>
+                    </div>
+                    <div class="contato-item">
+                        <div class="contato-icone">
+                        <ion-icon name="location-outline" class="icons-contato"></ion-icon>
+                        </div>
+                        <div>
+                        <span class="contato-rotulo">Localização</span>
+                        <span class="contato-endereco">Alameda dos Aromas, 420 - Jardins, </span>
+                        <br>
+                        <span class="contato-endereco">São Paulo - SP, 01410-000</span>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                <a class="btn btn-largo" href="https://www.google.com/maps/search/?api=1&query=Jardins+S%C3%A3o+Paulo+SP"
+                    rel="noopener noreferrer" target="_blank">
+                    <ion-icon name="map-outline" class="icon-mapa"></ion-icon>
+                    <span>Ver no Google Maps</span>
+                </a>
+                </div>
+                <div class="contato-visual">
+                <div class="fachada">
+                    <img class="foto" src="resources/img/geral/fachada-loja.jpg" alt="Fachada da Espresso Valença">
+                    <div class="fachada-selo">
+                    <ion-icon name="storefront-outline" class="icon-fachada-selo"></ion-icon>
+                    <span>Fachada Jardins</span>
+                    </div>
+                </div>
+
+                <div class="mapa" data-location="Alameda dos Aromas 420 Jardins São Paulo SP">
+                    <iframe class="mapa-iframe" src="https://www.google.com/maps?q=Jardins+S%C3%A3o+Paulo+SP&output=embed"
+                    allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
+                    </iframe>
+                    <div class="mapa-veu"></div>
+                    <div class="mapa-cartao">
+                    <ion-icon name="cafe-outline" class="icon-cafe-mapa"></ion-icon>
+                    <div>
+                        <p class="mapa-nome">Espresso Valença Café</p>
+                    </div>
+                    </div>
+                </div>
+                </div>
+            </div>
             </div>
         </section>
 
@@ -104,21 +663,22 @@
             <div class="footer-top">
                 <div class="footer-column">
                     <figure>
-                        <img src="resources/img/teste2.png" alt="Logo da Empresa">
+                        <img src="resources/img/logo_espresso_valenca.png" alt="Logo da espresso Valença Café">
                     </figure>
-                    <h3>Expresso Valença</h3>
+                    <h3>Espresso Valença</h3>
                     <p>Cafeteria artesanal dedicada à nobreza dos grãos especiais, métodos meticulosos e hospitalidade afetuosa no coração dos Jardins.</p>
-                    <a href="#">@expressovalenca</a>
+                    <a href="#">@cafevalenca</a>
                 </div>
                 
                 <nav class="footer-column">
                     <span>Navegação</span>
                     <ul>
-                        <li><a href="#">Início</a></li>
-                        <li><a href="#">Cafés Especiais</a></li>
-                        <li><a href="#">Doces &amp; Salgados</a></li>
-                        <li><a href="#">Métodos de Preparo</a></li>
-                        <li><a href="#">Conheça a Cafeteria</a></li>
+                        <li><a href="#topo">Início</a></li>
+                        <li><a href="#coffees">Cafés Especiais</a></li>
+                        <li><a href="#menu">Doces &amp; Salgados</a></li>
+                        <li><a href="#metodos">Métodos de Preparo</a></li>
+                        <li><a href="sobre_nos.html">Conheça a Cafeteria</a></li>
+                        <li><a href="formulario.html">Contato</a></li>
                     </ul>
                 </nav>
 
@@ -141,40 +701,416 @@
 
             <div class="footer-form">
                 <div class="left-form">
-                    <span>Clube de assinatura &amp; novidades</span>
+                    <span><ion-icon name="mail-outline"></ion-icon> Clube de assinatura &amp; novidades</span>
+                    <span class="titulo">Receba Novidades &amp; Torras Frescas </span>
                     <p>Cadastre-se para receber avisos em primeira mão de microlotes selecionados, convites exclusivos para cuppings e receitas da pâtisserie.</p>
-                    <span>Sem spam. Respeitamos seu tempo e seu café</span>
+                    <span class="aviso">Sem spam. Respeitamos seu tempo e seu café</span>
                 </div>
                 <div class="right-form">
-                    <form action="">
-                        <input type="text">
-                        <input type="email">
-                        <input type="tel">
-                        <select name="metodo" id="metodo">
-                            <option value="" selected disabled>Método de Preparo Favorito</option>
-                            <option value="hario">Hario V60</option>   
-                            <option value="prensa">Prensa Françesa</option>
-                            <option value="aeropress">Aeropress</option>
-                            <option value="chemex">Chemex</option>
-                        </select>
-                        <span>Interesses:</span>
-                        <input type="radio" name="opcao" id="novidades" value="novidades">
-                        <label for="novidades">Novidades de Microlotes</label>
-                        <input type="radio" name="opcao" id="workshops" value="workshops">
-                        <label for="workshops">Workshops &amp; Cuppings</label>
-                        <input type="submit" value="Inscrever-se">
+                    <form action="processadados.php">
+                        <!-- Linha 1 -->
+                        <div class="linha-inputs">
+                            <input type="text" placeholder="Seu nome completo">
+                            <input type="email" placeholder="Seu melhor e-mail">
+                        </div>
+
+                        <!-- Linha 2 -->
+                        <div class="linha-inputs">
+                            <input type="tel" placeholder="WhatsApp (com DDD)">
+                            <select name="metodo" id="metodo">
+                                <option value="" selected disabled>Método de preparo favorito</option>
+                                <option value="hario">Hario V60</option>   
+                                <option value="prensa">Prensa Francesa</option>
+                                <option value="aeropress">Aeropress</option>
+                                <option value="chemex">Chemex</option>
+                            </select>
+                        </div>
+
+                        <!-- Linha 3 (Rodapé do formulário) -->
+                        <div class="linha-rodape">
+                            <div class="interesses">
+                                <span>INTERESSES:</span>
+                                <div class="opcoes">
+                                    <input type="checkbox" name="opcao" id="novidades" value="novidades" checked>
+                                    <label for="novidades">Novidades de microlotes</label>
+
+                                    <input type="checkbox" name="opcao" id="workshops" value="workshops">
+                                    <label for="workshops">Workshops &amp; Cuppings</label>
+                                </div>
+                            </div>
+
+                            <input type="submit" value="✉ Inscrever-se" class="btn-enviar">
+                        </div>
                     </form>
                 </div>
             </div>
 
             <div class="footer-bottom">
-                <p>&copy; 2024 Grão & Afeto Café Artesanal. Todos os direitos reservados. Feito com paixão e afeto.</p>
+                <p>&copy; 2024 Espresso Valença Café Artesanal. Todos os direitos reservados. Feito com paixão e afeto.</p>
             </div>
         </footer>
     </div>
-</body>
 
+    <!-- MODAIS -->
+    <div class="modal fade" id="espressoModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal-cafe">
+                <div class="modal-header">
+                    <h4 class="modal-title">Espresso Blend da Casa</h4>
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="informacoes-cafe">
+                        <div>
+                            <strong>Tipo de Grão:</strong>
+                            <p>100% Arábica</p>
+                        </div>
+                        <div>
+                            <strong>Origem:</strong>
+                            <p>Minas Gerais</p>
+                        </div>
+                        <div>
+                            <strong>Intensidade:</strong>
+                            <ul>
+                                <li>
+                                    <ion-icon name="cafe"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe-outline"></ion-icon>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <strong>Notas Sensoriais:</strong>
+                            <p>Chocolate e caramelo</p>
+                        </div>
+                    </div>
+                    <div class="descricao-cafe">
+                        <strong>Descrição:</strong>
+                        <p>
+                            Um café especial de sabor marcante, produzido com
+                            grãos 100% arábica cuidadosamente selecionados.
+                            Sua combinação de notas de chocolate e caramelo
+                            proporciona uma experiência equilibrada e agradável.
+                        </p>
+                    </div>
+                    <div class="imagem-cafe">
+                        <img src="resources/img/cafes/espresso_blend.png"
+                            alt="Xícara de café Espresso Blend da Casa">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="catuaiModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal-cafe">
+                <div class="modal-header">
+                    <h4 class="modal-title">Catuaí Amarelo Vulcânico</h4>
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="informacoes-cafe">
+                        <div>
+                            <strong>Tipo de Grão:</strong>
+                            <p>100% Arábica &mdash; Catuaí Amarelo</p>
+                        </div>
+                        <div>
+                            <strong>Origem:</strong>
+                            <p>Região vulcânica de Poços de Caldas, MG</p>
+                        </div>
+                        <div>
+                            <strong>Intensidade:</strong>
+                            <ul>
+                                <li>
+                                    <ion-icon name="cafe"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe-outline"></ion-icon>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <strong>Notas Sensoriais:</strong>
+                            <p>Chocolate amargo, frutas amarelas e especiarias</p>
+                        </div>
+                    </div>
+                    <div class="descricao-cafe">
+                        <strong>Descrição:</strong>
+                        <p>
+                            Cultivado em solo de origem vulcânica, apresenta um sabor marcante e encorpado. A combinação de chocolate amargo, frutas amarelas e especiarias proporciona uma experiência intensa e complexa.
+                        </p>
+                    </div>
+                    <div class="imagem-cafe">
+                        <img src="resources/img/cafes/catuai_amarelo.png"
+                            alt="Xícara de café Catuaí Amarelo Vulcânico">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="bourbonModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal-cafe">
+                <div class="modal-header">
+                    <h4 class="modal-title">Bourbon Vermelho da Mantiquera</h4>
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="informacoes-cafe">
+                        <div>
+                            <strong>Tipo de Grão:</strong>
+                            <p>100% Arábica &mdash; Bourbon Vermelho</p>
+                        </div>
+                        <div>
+                            <strong>Origem:</strong>
+                            <p>Serra da Mantiqueira, MG</p>
+                        </div>
+                        <div>
+                            <strong>Intensidade:</strong>
+                            <ul>
+                                <li>
+                                    <ion-icon name="cafe"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe-outline"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe-outline"></ion-icon>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <strong>Notas Sensoriais:</strong>
+                            <p>Caramelo, frutas vermelhas e mel</p>
+                        </div>
+                    </div>
+                    <div class="descricao-cafe">
+                        <strong>Descrição:</strong>
+                        <p>
+                            Um café delicado e adocicado, produzido nas montanhas da Mantiqueira. Suas notas de frutas vermelhas e mel criam uma bebida equilibrada, com acidez agradável e aroma envolvente.
+                        </p>
+                    </div>
+                    <div class="imagem-cafe">
+                        <img src="resources/img/cafes/bourbon_vermelho.png"
+                            alt="Xícara de café Bourbon Vermelho">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="icatuModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal-cafe">
+                <div class="modal-header">
+                    <h4 class="modal-title">Icatu Floral &amp; Mel</h4>
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="informacoes-cafe">
+                        <div>
+                            <strong>Tipo de Grão:</strong>
+                            <p>100% Arábica &mdash; Icatu Amarelo</p>
+                        </div>
+                        <div>
+                            <strong>Origem:</strong>
+                            <p>Chapada Diamantina, BA</p>
+                        </div>
+                        <div>
+                            <strong>Intensidade:</strong>
+                            <ul>
+                                <li>
+                                    <ion-icon name="cafe"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe-outline"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe-outline"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe-outline"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe-outline"></ion-icon>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <strong>Notas Sensoriais:</strong>
+                            <p>Flores brancas, mel e frutas cítricas</p>
+                        </div>
+                    </div>
+                    <div class="descricao-cafe">
+                        <strong>Descrição:</strong>
+                        <p>
+                            Com perfil aromático e delicado, este café apresenta notas florais acompanhadas de uma doçura semelhante ao mel. Seu leve toque cítrico proporciona uma experiência suave e refrescante.
+                        </p>
+                    </div>
+                    <div class="imagem-cafe">
+                        <img src="resources/img/cafes/icatu_floral.png"
+                            alt="Xícara de café Icatu Floral e Mel">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="latteModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal-cafe">
+                <div class="modal-header">
+                    <h4 class="modal-title">Latte Caramelo Artesanal</h4>
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="informacoes-cafe">
+                        <div>
+                            <strong>Tipo de Grão:</strong>
+                            <p>Blend de Arábica e Robusta</p>
+                        </div>
+                        <div>
+                            <strong>Origem:</strong>
+                            <p>Brasil e Vietnã</p>
+                        </div>
+                        <div>
+                            <strong>Intensidade:</strong>
+                            <ul>
+                                <li>
+                                    <ion-icon name="cafe"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe-outline"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe-outline"></ion-icon>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <strong>Notas Sensoriais:</strong>
+                            <p>Caramelo, chocolate ao leite e baunilha</p>
+                        </div>
+                    </div>
+                    <div class="descricao-cafe">
+                        <strong>Descrição:</strong>
+                        <p>
+                            Uma combinação cremosa de Espresso e leite vaporizado, finalizada com caramelo artesanal. O blend proporciona uma base de café mais encorpada, equilibrada pela doçura do leite e do caramelo.
+                        </p>
+                    </div>
+                    <div class="imagem-cafe">
+                        <img src="resources/img/cafes/latte_caramelo.png"
+                            alt="Xícara de café Latte Caramelo Artesanal">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="brewModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal-cafe">
+                <div class="modal-header">
+                    <h4 class="modal-title">Cold Brew Frutado</h4>
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="informacoes-cafe">
+                        <div>
+                            <strong>Tipo de Grão:</strong>
+                            <p>Blend de Arábica — Catuaí e Mundo Novo</p>
+                        </div>
+                        <div>
+                            <strong>Origem:</strong>
+                            <p>Cerrado Mineiro, MG</p>
+                        </div>
+                        <div>
+                            <strong>Intensidade:</strong>
+                            <ul>
+                                <li>
+                                    <ion-icon name="cafe"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe-outline"></ion-icon>
+                                </li>
+                                <li>
+                                    <ion-icon name="cafe-outline"></ion-icon>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <strong>Notas Sensoriais:</strong>
+                            <p>Frutas vermelhas, laranja e rapadura</p>
+                        </div>
+                    </div>
+                    <div class="descricao-cafe">
+                        <strong>Descrição:</strong>
+                        <p>
+                            Extraído lentamente em água fria, apresenta um perfil naturalmente refrescante e adocicado. A combinação de diferentes variedades proporciona uma bebida equilibrada, com notas frutadas e baixa percepção de acidez.
+                        </p>
+                    </div>
+                    <div class="imagem-cafe">
+                        <img src="resources/img/cafes/cold_brew.png"
+                            alt="Xícara de café Cold Brew Frutado">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
     <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
     <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
-
+</body>
 </html>

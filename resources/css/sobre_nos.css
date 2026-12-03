@@ -1,0 +1,316 @@
+:root {
+    --fundo: #fcf7f3;
+    --card: #f9e9dc;
+    --marrom: #3a1408;
+    --marrom-medio: #702d19;
+    --texto: #66534b;
+    --linha: #eadbd0;
+}
+
+body {
+    background-color: var(--fundo);
+    font-family: "Archivo", Arial, sans-serif;
+    color: var(--texto);
+}
+
+ion-icon {
+    vertical-align: middle;
+}
+
+/* ---------- Cabeçalho da página ---------- */
+.hero-sobre {
+    width: 90%;
+    max-width: 700px;
+    margin: 60px auto 0;
+    text-align: center;
+}
+
+.hero-etiqueta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 20px;
+    padding: 5px 12px;
+    border-radius: 4px;
+    background-color: var(--card);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--marrom-medio);
+}
+
+.hero-sobre h1 {
+    margin-bottom: 18px;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 44px;
+    line-height: 1.15;
+    color: var(--marrom);
+}
+
+.hero-sobre p {
+    max-width: 520px;
+    margin: 0 auto;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* ---------- Título acima da timeline ---------- */
+.timeline-titulo {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.timeline-etiqueta {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.timeline-titulo h2 {
+    display: inline-block;
+    position: relative;
+    padding-bottom: 8px;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 26px;
+    color: var(--marrom);
+}
+
+.timeline-titulo h2::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 3px;
+    border-radius: 2px;
+    background-color: #f2c9b0;
+}
+
+/* ---------- Linha do tempo ---------- */
+.timeline {
+    position: relative;
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto 50px;
+}
+
+/* linha vertical central */
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 100%;
+    background-color: var(--linha);
+}
+
+/* cada capítulo: texto | espaço da linha | imagem */
+.capitulo {
+    display: grid;
+    grid-template-columns: 1fr 70px 1fr;
+    align-items: center;
+    position: relative;
+    margin-bottom: 40px;
+}
+
+/* texto (coluna da esquerda) */
+.capitulo .texto {
+    grid-column: 1;
+    grid-row: 1;
+    padding-right: 15px;
+    text-align: right;
+}
+
+.texto h3 {
+    margin-bottom: 8px;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 17px;
+    line-height: 1.25;
+    color: var(--marrom);
+}
+
+.texto p {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* detalhe embaixo do parágrafo */
+.texto .detalhe {
+    display: block;
+    margin-top: 10px;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--texto);
+}
+
+.texto .detalhe ion-icon {
+    margin-right: 4px;
+}
+
+/* imagem (coluna da direita) */
+.capitulo figure {
+    grid-column: 3;
+    grid-row: 1;
+    padding: 5px;
+    border-radius: 4px;
+    background-color: var(--card);
+}
+
+.capitulo img {
+    display: block;
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+/* número no centro da linha */
+.numero {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    min-width: 30px;
+    padding: 8px;
+    border-radius: 4px;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(58, 20, 8, 0.12);
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--marrom);
+}
+
+/* capítulos pares: inverte texto e imagem */
+.capitulo:nth-child(even) .texto {
+    grid-column: 3;
+    padding-right: 0;
+    padding-left: 15px;
+    text-align: left;
+}
+
+.capitulo:nth-child(even) figure {
+    grid-column: 1;
+}
+
+/* ---------- Nossos Alicerces ---------- */
+.sobre-nos {
+    width: 90%;
+    max-width: 900px;
+    margin: 80px auto 60px;
+    text-align: center;
+}
+
+.sobre-nos-etiqueta {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.sobre-nos-titulo {
+    margin-bottom: 12px;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 36px;
+    color: var(--marrom);
+}
+
+.sobre-nos-intro {
+    max-width: 480px;
+    margin: 0 auto 40px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.sobre-nos-bottom {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    text-align: left;
+}
+
+.card-sobre-nos {
+    padding: 20px;
+    border-radius: 6px;
+    background-color: var(--card);
+}
+
+.card-sobre-nos ion-icon {
+    display: block;
+    width: 40px;
+    height: 40px;
+    margin-bottom: 20px;
+    padding: 9px;
+    border-radius: 6px;
+    background-color: white;
+    color: var(--marrom);
+}
+
+.card-sobre-nos h3 {
+    margin-bottom: 8px;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 18px;
+    line-height: 1.25;
+    color: var(--marrom);
+}
+
+.card-sobre-nos p {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 600px) {
+
+    .hero-sobre h1 {
+        font-size: 30px;
+    }
+
+    .timeline-titulo h2 {
+        font-size: 22px;
+    }
+
+    .timeline::before {
+        left: 15px;
+    }
+
+    .capitulo {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding-left: 40px;
+    }
+
+    .capitulo .texto,
+    .capitulo:nth-child(even) .texto {
+        grid-column: 1;
+        grid-row: auto;
+        padding: 0;
+        text-align: left;
+    }
+
+    .capitulo figure,
+    .capitulo:nth-child(even) figure {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .numero {
+        left: 15px;
+        top: 20px;
+    }
+
+    .sobre-nos-titulo {
+        font-size: 28px;
+    }
+
+    .sobre-nos-bottom {
+        grid-template-columns: 1fr;
+    }
+}

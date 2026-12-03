@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="resources/css/styles.css">
+    <link rel="stylesheet" href="resources/css/formulario.css">
+    <title>Contato | Espresso Valença Café</title>
+</head>
+<body>
+    <header class="little-header">
+        <nav class="navbar navbar-expand-lg nav-header">
+            <div class="container-fluid">
+                <a class="navbar-brand logo" href="#">
+                    <figure class="logo">
+                        <img src="resources/img/logo_espresso_valenca.png" alt="Logo da Espresso Valença Café">
+                    </figure>
+                </a>
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menu"
+                        aria-controls="menu"
+                        aria-expanded="false"
+                        aria-label="Abrir menu de navegação">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#coffees">Cafés &amp; Lanches</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#metodos">Métodos de Preparo</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#ambiente">Ambiente</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#equipe">Equipe</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="sobre_nos.html">Espresso Valença</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="formulario.html">Contato</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <div class="contato-hero">
+        <div class="contato-hero-texto">
+            <span class="etiqueta"><span class="etiqueta-quadrado"></span>Canal direto & hospitalidade</span>
+            <h1>Vamos Tomar um Café e Conversar?</h1>
+        </div>
+        <p>
+            Seja para agendar uma degustação guiada, planejar um evento intimista, consultar reservas de mesas ou propor parcerias em microlotes especiais, preencha o formulário abaixo.
+        </p>
+    </div>
+    <main class="contato-main">
+        <form class="form-contato" action="#" method="post">
+            <div class="form-topo">
+                <span class="form-titulo">Formulario de solicitação & diálogo</span>
+                <span class="form-resposta">
+                    <ion-icon name="time-outline"></ion-icon>
+                    Resposta em até 4H
+                </span>
+            </div>
+
+            <div class="form-grid">
+                <div class="campo">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail principal</label>
+                    <input type="email" id="email" name="email" placeholder="seuemial@exemplo" required>
+                </div>
+
+                <div class="campo">
+                    <label for="telefone">Telefone / WhatsApp</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required>
+                </div>
+
+                <div class="campo">
+                    <label for="assunto">
+                        <ion-icon name="document-text-outline"></ion-icon>
+                        Assunto / Motivo do contato
+                    </label>
+                    <select name="assunto" id="assunto">
+                        <option>Reserva de Mesa ou Degustação</option>
+                        <option>Evento Intimista</option>
+                        <option>Parceria co Produtores</option>
+                        <option>Escola de Baristas</option>
+                        <option>Outro assunto</option>
+                    </select>
+                </div>
+
+                <div class="campo campo-largo">
+                    <label for="data">
+                        <ion-icon name="calendar-outline"></ion-icon>
+                        Data & horário sugeridos (opcional)
+                    </label>
+                    <input type="datetime-local" id="data" name="data">
+                </div>
+
+                <fieldset class="campo campo-largo">
+                    <legend>
+                        <ion-icon name="grid-outline"></ion-icon>
+                        Preferências de ambiente
+                    </legend>
+                    <div class="opcoes">
+                        <label class="opcao">
+                            <input type="radio" name="ambiente" value="Jardim" checked>
+                            <span>Salão do Jardim</span>
+                        </label>
+                        <label class="opcao">
+                            <input type="radio" name="ambiente" value="mezanino">
+                            <span>Mezanino</span>
+                        </label>
+                        <label class="opcao">
+                            <input type="radio" name="ambiente" value="deck">
+                            <span>Deck Pet</span>
+                        </label>
+                        <label class="opcao">
+                            <input type="radio" name="ambiente" value="balcao">
+                            <span>Balcão</span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div class="campo campo-largo">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea name="mensagem" id="mensagem" rows="5" placeholder="Como podemos te ajudar?" required></textarea>
+                </div>
+            </div>
+
+            <div class="form-rodape">
+                <span class="form-aviso">
+                    <ion-icon name="shield-checkmark-outline"></ion-icon>
+                    Atendimento acolhedor e resposta rápida.
+                </span>
+                <button type="submit" class="btn-enviar">
+                    <ion-icon name="paper-plane-outline"></ion-icon>
+                    Enviar mensagem
+                </button>
+            </div>
+        </form>
+    </main>
+
+     <!-- RODAPÉ -->
+    <footer>
+            <div class="footer-top">
+                <div class="footer-column">
+                    <figure>
+                        <img src="resources/img/logo_espresso_valenca.png" alt="Logo da Espresso Valença Café">
+                    </figure>
+                    <h3>Espresso Valença</h3>
+                    <p>Cafeteria artesanal dedicada à nobreza dos grãos especiais, métodos meticulosos e hospitalidade afetuosa no coração dos Jardins.</p>
+                    <a href="#">@cafevalenca</a>
+                </div>
+                
+                <nav class="footer-column">
+                    <span>Navegação</span>
+                    <ul>
+                        <li><a href="index.html#coffees">Cafés Especiais</a></li>
+                        <li><a href="index.html#menu">Doces &amp; Salgados</a></li>
+                        <li><a href="index.html#metodos">Métodos de Preparo</a></li>
+                        <li><a href="sobre_nos.html">Conheça a Cafeteria</a></li>
+                        <li><a href="formulario.html">Contato</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer-column">
+                    <span>Atendimentos &amp; Visitas</span>
+                    <div class="item-footer">
+                        <ion-icon name="pin"></ion-icon>
+                        <p>Alameda dos Aromas, 420 - Bairro Jardins, São Paulo - SP, 01410-000</p>
+                    </div>
+                    <div class="item-footer">
+                        <ion-icon name="call"></ion-icon>
+                        <p>+55 (11) 5555-5555</p>
+                    </div>
+                    <div class="item-footer">
+                        <ion-icon name="time"></ion-icon>
+                        <p>Terça a Domingo: 08h00 às 20h00</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Espresso Valença Café Artesanal. Todos os direitos reservados. Feito com paixão e afeto.</p>
+            </div>
+        </footer>
+ <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+ <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
