@@ -1,405 +1,285 @@
-:root {
-    --fundo: #fcf7f3;
-    --card: #f9e9dc;
-    --campo: #fdf6f0;
-    --marrom: #3a1408;
-    --marrom-medio: #702d19;
-    --texto: #66534b;
-    --destaque: #ffb596;
-    --borda: #eadbd0;
-}
-
+/* Página Contato / Formulário (sem rodapé)
+   CSS independente: não precisa do styles.css para a seção (só o menu do topo usa).
+   Cabeçalho na mesma escala das seções do index. */
 body {
-    background-color: var(--fundo);
-    font-family: "Archivo", Arial, sans-serif;
-    color: var(--texto);
+    background-color: #fff8f5;
+    font-family: "Plus Jakarta Sans", Arial, sans-serif;
+    color: #2f1500;
 }
 
 ion-icon {
     vertical-align: middle;
 }
 
-/* Cabçalho */
-.contato-hero {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    gap: 40px;
-    width: 92%;
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 40px 0 30px;
+/* ---------- Seção ---------- */
+.ct {
+    width: 100%;
+    padding: 96px 24px;
+    background-color: #fff8f5;
 }
 
-.etiqueta {
+.ct-conteudo {
+    width: 100%;
+    max-width: 1152px;
+    margin: 0 auto;
+}
+
+.ct *,
+.ct *::before,
+.ct *::after {
+    box-sizing: border-box;
+}
+
+.ct h1,
+.ct p,
+.ct legend {
+    margin: 0;
+}
+
+/* ---------- Cabeçalho (título à esquerda, texto à direita) ---------- */
+.ct-hero {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.ct-etiqueta {
     display: flex;
     align-items: center;
     gap: 6px;
-    font-size: 9px;
-    font-weight: 700;
+    margin-bottom: 8px;
+    font: 700 9px/16px "Plus Jakarta Sans", sans-serif;
     letter-spacing: 1.2px;
     text-transform: uppercase;
-    color: var(--marrom-medio);
-    margin-bottom: 10px;
+    color: #82533b;
 }
 
-.etiquta-quadrado {
+.ct-quadrado {
     width: 8px;
     height: 8px;
     border-radius: 2px;
-    background-color: var(--marrom);
+    background-color: #301304;
 }
 
-.contato-hero h1 {
-    font-family: "Playfair Display", Georgia, serif;
-    white-space: nowrap;
-    font-size: 34px;
-    line-height: 1.15;
-    color: var(--marrom);
+.ct-titulo {
+    font: 600 28px/36px "Playfair Display", serif;
+    letter-spacing: 0;
+    word-spacing: 0;
+    color: #301304;
 }
 
-.contato-hero p {
-    max-width: 340px;
-    font-size: 12px;
-    line-height: 1.6;
+.ct-texto {
+    max-width: 420px;
+    font: 500 15px/1.5 "Plus Jakarta Sans", sans-serif;
+    color: #51443f;
 }
 
-/* Formulario */
-.contato-main {
-    width: 92%;
-    max-width: 1000px;
-    margin: 0 auto 60px;
-}
-
-.form-contato {
-    max-width: 540px;
+/* ---------- Formulário ---------- */
+.ct-form {
+    max-width: 520px;
     margin: 0 auto;
-    padding: 22px 12px;
-    background-color: var(--card);
+    padding: 24px 20px;
     border-radius: 6px;
+    background-color: #fdebdd;
 }
 
-.form-topo {
+.ct-form-topo {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-bottom: 12px;
-    margin-bottom: 14px;
-    font-size: 9px;
+    gap: 12px;
+    margin-bottom: 20px;
+    font: 500 11px/16px "Plus Jakarta Sans", sans-serif;
+    color: #51443f;
 }
 
-.form-titulo {
+.ct-form-titulo {
+    padding-bottom: 4px;
+    border-bottom: 2px solid #301304;
+    font-size: 9px;
     font-weight: 700;
     letter-spacing: 0.5px;
     text-transform: uppercase;
-    color: var(--marrom);
-    padding-bottom: 4px;
-    border-bottom: 2px solid var(--marrom)
+    color: #301304;
 }
 
-.form-resposta {
+.ct-form-resposta {
     display: flex;
     align-items: center;
     gap: 4px;
 }
 
-.form-grid {
+.ct-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 14px 8px;
+    grid-template-columns: 1fr;
+    gap: 18px 12px;
 }
 
-.campo-largo {
-    grid-column: 1 / -1;
-}
-
-.campo {
-    border: none;
+.ct-campo {
     min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
 }
 
-.campo label,
-.campo legend {
+.ct-campo label,
+.ct-campo legend {
     display: flex;
     align-items: center;
     gap: 4px;
+    float: none;
+    width: auto;
     margin-bottom: 6px;
-    font-size: 10px;
-    font-weight: 700;
-    color: var(--marrom);
+    font: 700 12px/16px "Plus Jakarta Sans", sans-serif;
+    color: #301304;
 }
 
-.campo input[type="text"],
-.campo input[type="email"],
-.campo input[type="tel"],
-.campo input[type="datetime-local"],
-.campo select,
-.campo textarea {
+.ct-campo input[type="text"],
+.ct-campo input[type="email"],
+.ct-campo input[type="tel"],
+.ct-campo input[type="datetime-local"],
+.ct-campo select,
+.ct-campo textarea {
     width: 100%;
-    padding: 12px 10px;
+    padding: 13px 12px;
     border: 1px solid transparent;
     border-radius: 2px;
-    background-color: var(--campo);
-    font-family: inherit;
-    font-size: 11px;
-    color: var(--marrom);
+    background-color: #fff8f5;
+    font: 500 13px/1.3 "Plus Jakarta Sans", sans-serif;
+    color: #301304;
 }
 
-.campo textarea {
+.ct-campo textarea {
+    min-height: 120px;
     resize: vertical;
-    min-height: 100px;
 }
 
-.campo ::placeholder {
+.ct-campo ::placeholder {
     color: #b3a199;
 }
 
-.campo input:focus,
-.campo select:focus,
-.campo textarea:focus {
+.ct-campo input:focus,
+.ct-campo select:focus,
+.ct-campo textarea:focus {
     outline: none;
-    border-color: var(--marrom-medio);
-    background-color: white;
+    border-color: #82533b;
+    background-color: #fff;
 }
 
-/* Preferencias de ambiente (botões de seleção) */
-.opcoes {
+/* Preferência de ambiente (botões de seleção) */
+.ct-opcoes {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 2px;
 }
 
-.campo.opcao {
+.ct-campo label.ct-opcao {
     display: block;
-    margin-bottom: 0;
+    margin: 0;
     cursor: pointer;
 }
 
-.opcao input {
+.ct-opcao input {
     position: absolute;
     opacity: 0;
     pointer-events: none;
 }
 
-.opcao span {
+.ct-opcao span {
     display: block;
     padding: 9px 4px;
-    background-color: var(--campo);
+    background-color: #fff8f5;
     text-align: center;
-    font-size: 9px;
-    font-weight: 700;
-    color: var(--marrom);
+    font: 700 11px/16px "Plus Jakarta Sans", sans-serif;
+    color: #301304;
     transition: background-color 0.2s;
 }
 
-.opcao input:checked + span {
-    background-color: var(--destaque);
+.ct-opcao input:checked + span {
+    background-color: #ffb596;
 }
 
-.opcao input:focus-visible + span {
-    outline: 2px solid var(--marrom-medio);
+.ct-opcao input:focus-visible + span {
+    outline: 2px solid #82533b;
 }
 
-/* Rodapé dp formulario */
-.form-rodape {
+/* Rodapé do formulário */
+.ct-form-rodape {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-    margin-top: 20px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    margin-top: 24px;
 }
 
-.form-aviso {
+.ct-aviso {
     display: flex;
     align-items: center;
     gap: 5px;
-    font-size: 9px;
+    font: 500 11px/16px "Plus Jakarta Sans", sans-serif;
+    color: #51443f;
 }
 
-.btn-enviar {
+.ct-enviar {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 6px;
-    padding: 10px 20px;
-    border: none;
+    padding: 11px 22px;
+    border: 0;
     border-radius: 3px;
-    background-color: var(--marrom);
-    color: white;
-    font-family: inherit;
+    background-color: #301304;
+    font: 700 12px/16px "Plus Jakarta Sans", sans-serif;
+    color: #fff;
     cursor: pointer;
     transition: background-color 0.2s;
 }
 
-.btn-enviar:hover {
-    background-color: var(--marrom-medio);
+.ct-enviar:hover {
+    background-color: #702d19;
 }
 
-/* Rodape do site */
-.rodape {
-    background-color: #fcebdf;
-    padding: 40px 0 50px;
-}
-
-.rodape-grid {
-    display: grid;
-    grid-template-columns: 1.3fr 1fr 1fr;
-    gap: 40px;
-    width: 92%;
-    max-width: 1000px;
-    margin: 0 auto;
-}
-
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin-bottom: 12px;
-}
-
-.logo-icone {
-    display: grid;
-    place-items: center;
-    width: 30px;
-    height: 30px;
-    border-radius: 4px;
-    background-color: var(--marrom);
-    color: white;
-    font-size: 16px;
-}
-
-.logo-nome {
-    font-family: "Playfair Display", Georgia, serif;
-    font-size: 17px;
-    font-weight: 700;
-    color: var(--marrom);
-}
-
-.rodape-marca p {
-    max-width: 230px;
-    margin-bottom: 14px;
-    font-size: 11px;
-    line-height: 1.5;
-}
-
-.insta {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    padding: 5px 12px;
-    border-radius: 20px;
-    background-color: #f9dccb;
-    font-size: 10px;
-    font-weight: 600;
-    color: var(--marrom);
-    text-decoration: none;
-}
-
-.rodape-coluna h4 {
-    margin-bottom: 14px;
-    font-family: "Playfair Display", Georgia, serif;
-    font-size: 15px;
-    color: var(--marrom);
-}
-
-.rodape-coluna ul {
-    list-style: none;
-}
-
-.rodape-coluna li {
-    margin-bottom: 8px;
-    font-size: 11px;
-}
-
-.rodape-coluna a {
-    color: var(--texto);
-    text-decoration: none;
-}
-
-.rodape-coluna a:hover {
-    color: var(--marrom);
-    text-decoration: underline;
-}
-
-.rodape-info li {
-    display: flex;
-    gap: 8px;
-    line-height: 1.5;
-    margin-bottom: 10px;
-}
-
-.rodape-info ion-icon {
-    flex-shrink: 0;
-    margin-top: 2px;
-    font-size: 13px;
-    color: var(--marrom);
-}
-
-.rodape-info strong {
-    color: var(--marrom);
-}
-
-.rodape-info .sem-icone {
-    padding-left: 21px;
-}
-
-
-/* Responsivo */
-@media (max-width: 700px) {
-    .contato-hero {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 14px;
-    }
-
-    .contato-hero h1 {
-        white-space: normal;
-        font-size: 28px;
-    }
-
-    .form-grid {
+/* ---------- Responsivo ---------- */
+@media only screen and (min-width: 600px) {
+    .ct-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    form-rodape {
-        flex-direction: column;
-        align-items: stretch;
+    .ct-largo {
+        grid-column: 1 / -1;
     }
 
-    .btn-enviar {
-        justify-content: center;
+    .ct-opcoes {
+        grid-template-columns: repeat(4, 1fr);
     }
 
-    .rodape-grid {
-        grid-template-columns: 1fr;
-        gap: 30px;
+    .ct-form-rodape {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
     }
 }
 
-@media only screen and (max-width: 600px) {
-    footer {
-        padding-top: 30px
+@media only screen and (min-width: 768px) {
+    .ct {
+        padding-left: 32px;
+        padding-right: 32px;
     }
 
-    .footer-column > p {
-        width: 100%; 
+    .ct-titulo {
+        font-size: 40px;
+        line-height: 48px;
     }
 
-    .linha-inputs {
-        flex-direction: column; 
-        gap: 12px;
+    .ct-hero {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 40px;
     }
 
-    .linha-rodape {
-        flex-direction: column; 
-        align-items: flex-start;
-        gap: 20px;
-    }
-
-    .opcoes {
-        flex-wrap: wrap;
-    }
-
-    .btn-enviar {
-        width: 100%;
+    .ct-hero > div {
+        flex-shrink: 0;
     }
 }

@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="resources/css/social.css">
+    <link rel="stylesheet" href="resources/css/preparo.css">
     <link rel="stylesheet" href="resources/css/styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -80,196 +82,206 @@
         </header>
 
         <section class="coffee" id="coffees">
-            <div class="coffes">
-                <div class="top-coffee">
-                    <div>
-                        <span>Nossa Carta Autoral</span>
-                        <h2>Nossa Seleção de Cafés Especiais</h2>
-                    </div>   
-                    <p>Cada xícara traduz um terroir único. Conheça as notas aromáticas, altitude de colheita e métodos recomendados.</p>
-                </div>
-                <div class="bottom-coffee">
-                    <a class="espresso" href="#espressoModal" data-bs-toggle="modal" data-bs-target="#espressoModal">
-                        <div class="name-coffee">
-                            <h3>Espresso Blend da Casa</h3>
-                            <span>&#43;</span>
-                        </div>
-                    </a>
-                    <a class="catuai" href="#catuaiModal" data-bs-toggle="modal" data-bs-target="#catuaiModal">
-                        <div class="name-coffee">
-                            <h3>Catuaí Amarelo Vulcânico</h3>
-                            <span>&#43;</span>
-                        </div>
-                    </a>
-                    <a class="bourbon" href="#bourbonModal" data-bs-toggle="modal" data-bs-target="#bourbonModal">
-                        <div class="name-coffee">
-                            <h3>Bourbon Vermelho da Mantiqueira</h3>
-                            <span>&#43;</span>
-                        </div>
-                    </a>
-                    <a class="icatu" href="#icatuModal" data-bs-toggle="modal" data-bs-target="#icatuModal">
-                        <div class="name-coffee">
-                            <h3>Icatu Floral & Mel</h3>
-                            <span>&#43;</span>
-                        </div>
-                    </a>
-                    <a class="latte" href="#latteModal" data-bs-toggle="modal" data-bs-target="#latteModal">
-                        <div class="name-coffee">
-                            <h3>Latte Caramelo Artesanal</h3>
-                            <span>&#43;</span>
-                        </div>
-                    </a>
-                    <a class="cold-brew" href="#brewModal" data-bs-toggle="modal" data-bs-target="#brewModal">
-                        <div class="name-coffee">
-                            <h3>Cold Brew Frutado</h3>
-                            <span>&#43;</span>
-                        </div>
-                    </a>
-                </div>
+            <div class="top-coffee">
+                <div>
+                    <span>Nossa Carta Autoral</span>
+                    <h2>Nossa Seleção de Cafés Especiais</h2>
+                </div>   
+                <p>Cada xícara traduz um terroir único. Conheça as notas aromáticas, altitude de colheita e métodos recomendados.</p>
+            </div>
+            <div class="bottom-coffee">
+                <a class="espresso" href="#espressoModal" data-bs-toggle="modal" data-bs-target="#espressoModal">
+                    <div class="name-coffee">
+                        <h3>Espresso Blend da Casa</h3>
+                        <span>&#43;</span>
+                    </div>
+                </a>
+                <a class="catuai" href="#catuaiModal" data-bs-toggle="modal" data-bs-target="#catuaiModal">
+                    <div class="name-coffee">
+                        <h3>Catuaí Amarelo Vulcânico</h3>
+                        <span>&#43;</span>
+                    </div>
+                </a>
+                <a class="bourbon" href="#bourbonModal" data-bs-toggle="modal" data-bs-target="#bourbonModal">
+                    <div class="name-coffee">
+                        <h3>Bourbon Vermelho da Mantiqueira</h3>
+                        <span>&#43;</span>
+                    </div>
+                </a>
+                <a class="icatu" href="#icatuModal" data-bs-toggle="modal" data-bs-target="#icatuModal">
+                    <div class="name-coffee">
+                        <h3>Icatu Floral & Mel</h3>
+                        <span>&#43;</span>
+                    </div>
+                </a>
+                <a class="latte" href="#latteModal" data-bs-toggle="modal" data-bs-target="#latteModal">
+                    <div class="name-coffee">
+                        <h3>Latte Caramelo Artesanal</h3>
+                        <span>&#43;</span>
+                    </div>
+                </a>
+                <a class="cold-brew" href="#brewModal" data-bs-toggle="modal" data-bs-target="#brewModal">
+                    <div class="name-coffee">
+                        <h3>Cold Brew Frutado</h3>
+                        <span>&#43;</span>
+                    </div>
+                </a>
             </div>
         </section>
 
         <section class="menu" id="menu-snacks">
             <div class="menu-topo">
-                <span class="menu-etiqueta">Pâtisserie & fornada fresca</span>
-                <h2>Doces & Salgados Artesanais</h2>
+                <span class="menu-etiqueta">Pâtisserie &amp; fornada fresca</span>
+                <h2>Doces &amp; Salgados Artesanais</h2>
                 <p>
-                    Receitas de fermentação lenta e confeitaria francesa elaboradas na nossa cozinha para harmonizar com cada grão
+                    Receitas de fermentação lenta e confeitaria francesa elaboradas na nossa cozinha para harmonizar com cada grão.
                 </p>
             </div>
+
             <div class="menu-grid">
                 <article class="item-menu">
                     <img src="resources/img/snacks/cheesecake_frutas.png" alt="Cheesecake de frutas vermelhas com calda rústica">
-                    <details>
-                        <summary>
-                            <div class="item-titulo">
-                                <h3>Cheesecake de Frutas Vermelhos</h3>
-                                <span>Confeitaria de Origem & Calda Rústica</span>
-                            </div>
+                    <div class="item-detalhes">
+                        <button class="item-toggle collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#desc-cheesecake" aria-expanded="false" aria-controls="desc-cheesecake">
+                            <span class="item-titulo">
+                                <h3>Cheesecake de Frutas Vermelhas</h3>
+                                <span>Confeitaria de Origem &amp; Calda Rústica</span>
+                            </span>
                             <ion-icon name="chevron-down"></ion-icon>
-                        </summary>
-                        <p>O contraste entre a doçura suave do creme, a crocância da base e a acidez fresca das frutas vermelhas é a sua principal característica.</p>
-                    </details>
+                        </button>
+                        <div class="collapse" id="desc-cheesecake">
+                            <p>Base crocante de biscoito amanteigado, creme leve de queijo e calda artesanal de frutas vermelhas.</p>
+                        </div>
+                    </div>
                 </article>
 
                 <article class="item-menu">
                     <img src="resources/img/snacks/torta_opera.png" alt="Fatia de torta Ópera de café e ganache">
-                    <details>
-                        <summary>
-                            <div class="item-titulo">
-                                <h3>Torta Ópera de Café & Ganache</h3>
+                    <div class="item-detalhes">
+                        <button class="item-toggle collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#desc-opera" aria-expanded="false" aria-controls="desc-opera">
+                            <span class="item-titulo">
+                                <h3>Torta Ópera de Café &amp; Ganache</h3>
                                 <span>Clássico Francês Autoral</span>
-                            </div>
+                            </span>
                             <ion-icon name="chevron-down"></ion-icon>
-                        </summary>
-                        <p>Camadas de biscuit Joconde, creme de café e ganche de chocolate amargo, finalizando com folha de ouro</p>
-                    </details>
+                        </button>
+                        <div class="collapse" id="desc-opera">
+                            <p>Camadas de biscuit Joconde, creme de café e ganache de chocolate amargo, finalizadas com folha de ouro.</p>
+                        </div>
+                    </div>
                 </article>
 
                 <article class="item-menu">
                     <img src="resources/img/snacks/cinnamon_roll.png" alt="Cinnamon roll com glacê quente">
-                    <details>
-                        <summary>
-                            <div class="item-titulo">
+                    <div class="item-detalhes">
+                        <button class="item-toggle collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#desc-cinnamon" aria-expanded="false" aria-controls="desc-cinnamon">
+                            <span class="item-titulo">
                                 <h3>Cinnamon Roll com Glacê Quente</h3>
-                                <span>Clássico Macio & Canela</span>
-                            </div>
+                                <span>Fornada Matinal com Canela Pura</span>
+                            </span>
                             <ion-icon name="chevron-down"></ion-icon>
-                        </summary>
-                        <p>Massa macia de fermentação lenta, recheio de canlea pura e glacê servido quentinho na hora.</p>
-                    </details>
+                        </button>
+                        <div class="collapse" id="desc-cinnamon">
+                            <p>Massa macia de fermentação lenta, recheio de canela pura e glacê servido quentinho na hora.</p>
+                        </div>
+                    </div>
                 </article>
 
                 <article class="item-menu">
-                    <img src="resources/img/snacks/croissant_folhado.png" alt="Croaissant folhado com manteiga">
-                    <details>
-                        <summary>
-                            <div class="item-titulo">
-                                <h3>Croaissant Folhado com Manteiga</h3>
-                                <span>Laminação Francesa de 72 horas</span>
-                            </div>
+                    <img src="resources/img/snacks/croissant_folhado.png" alt="Croissant folhado com manteiga">
+                    <div class="item-detalhes">
+                        <button class="item-toggle collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#desc-croissant" aria-expanded="false" aria-controls="desc-croissant">
+                            <span class="item-titulo">
+                                <h3>Croissant Folhado com Manteiga</h3>
+                                <span>Laminação Francesa de 72 Horas</span>
+                            </span>
                             <ion-icon name="chevron-down"></ion-icon>
-                        </summary>
-                        <p>Massa laminada por três dias com manteiga de leite fresco, crocante por fora e alveolada por dentro</p>
-                    </details>
+                        </button>
+                        <div class="collapse" id="desc-croissant">
+                            <p>Massa laminada por três dias com manteiga de leite fresco, crocante por fora e alveolada por dentro.</p>
+                        </div>
+                    </div>
                 </article>
 
                 <article class="item-menu">
                     <img src="resources/img/snacks/toast_cogumelos.png" alt="Toast de sourdough com cogumelos">
-                    <details>
-                        <summary>
-                            <div class="item-titulo">
+                    <div class="item-detalhes">
+                        <button class="item-toggle collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#desc-toast" aria-expanded="false" aria-controls="desc-toast">
+                            <span class="item-titulo">
                                 <h3>Toast Sourdough com Cogumelos</h3>
-                                <span>Fermentação Natural & Mix de Cogumelos</span>
-                            </div>
+                                <span>Fermentação Natural &amp; Mix de Cogumelos</span>
+                            </span>
                             <ion-icon name="chevron-down"></ion-icon>
-                        </summary>
-                        <p>Pão de fermentação natural tostado, coberto com mix de cogumelos salteados na manteiga e ervas frescas.</p>
-                    </details>
+                        </button>
+                        <div class="collapse" id="desc-toast">
+                            <p>Pão de fermentação natural tostado, coberto com mix de cogumelos salteados na manteiga e ervas frescas.</p>
+                        </div>
+                    </div>
                 </article>
 
                 <article class="item-menu">
                     <img src="resources/img/snacks/pao_de_queijo.png" alt="Cesta de pães de queijo canastra">
-                    <details>
-                        <summary>
-                            <div class="item-titulo">
+                    <div class="item-detalhes">
+                        <button class="item-toggle collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#desc-pao" aria-expanded="false" aria-controls="desc-pao">
+                            <span class="item-titulo">
                                 <h3>Pão de Queijo Canastra (Porção)</h3>
-                                <span>Queijo da Serra & Polvilho Caipira</span>
-                            </div>
+                                <span>Queijo da Serra &amp; Polvilho Caipira</span>
+                            </span>
                             <ion-icon name="chevron-down"></ion-icon>
-                        </summary>
-                        <p>Porção de pães de queijo feitos com queijo Canastra curado e polvilho azedo, servidos quentes.</p>
-                    </details>
+                        </button>
+                        <div class="collapse" id="desc-pao">
+                            <p>Porção de pães de queijo feitos com queijo Canastra curado e polvilho azedo, servidos quentes.</p>
+                        </div>
+                    </div>
                 </article>
             </div>
         </section>
 
-        <section class="metodos" id="metodos">
-
-            <div class="metodos-topo">
+        <section class="met" id="metodos-preparo">
+            <div class="met-conteudo">
+            <div class="met-topo">
                 <div>
-                    <span class="metodos-etiqueta">Ciência & rituais</span>
-                    <h2>Métodos de Preparo</h2>
+                    <span class="met-etiqueta">Ciência &amp; rituais</span>
+                    <h2 class="met-titulo">Métodos de Preparo</h2>
                 </div>
-                <p>
+                <p class="met-texto">
                     A mesma semente se transforma através da geometria do filtro, tempo de infusão e granulometria do grão moído na hora.
                 </p>
             </div>
 
-            <div class="metodos-grid">
-
-                <article class="metodo">
-                    <span class="metodo-icone"><ion-icon name="flower-outline"></ion-icon></span>
-                    <span class="metodo-origem">01 / Japão</span>
+            <div class="met-grid">
+                <article class="met-card">
+                    <span class="met-icone"><ion-icon name="flower-outline"></ion-icon></span>
+                    <span class="met-origem">01 / Japão</span>
                     <h3>Hario V60</h3>
                     <p>Extração cônica em papel especial que ressalta acidez brilhante e notas florais delicadas.</p>
-                    <a href="#" class="btn-saiba">Saiba mais</a>
+                    <a href="#" class="met-btn">Saiba mais</a>
                 </article>
 
-                <article class="metodo">
-                    <span class="metodo-icone"><ion-icon name="hourglass-outline"></ion-icon></span>
-                    <span class="metodo-origem">02 / França</span>
+                <article class="met-card">
+                    <span class="met-icone"><ion-icon name="hourglass-outline"></ion-icon></span>
+                    <span class="met-origem">02 / França</span>
                     <h3>Prensa Francesa</h3>
                     <p>Infusão por imersão que preserva os óleos essenciais naturais, gerando corpo potente e cremoso.</p>
-                    <a href="#" class="btn-saiba">Saiba mais</a>
+                    <a href="#" class="met-btn">Saiba mais</a>
                 </article>
 
-                <article class="metodo">
-                    <span class="metodo-icone"><ion-icon name="contract-outline"></ion-icon></span>
-                    <span class="metodo-origem">03 / EUA</span>
+                <article class="met-card">
+                    <span class="met-icone"><ion-icon name="contract-outline"></ion-icon></span>
+                    <span class="met-origem">03 / EUA</span>
                     <h3>Aeropress</h3>
                     <p>Pressão rápida de ar combinada com imersão curta, valorizando doçura pronunciada e versatilidade.</p>
-                    <a href="#" class="btn-saiba">Saiba mais</a>
+                    <a href="#" class="met-btn">Saiba mais</a>
                 </article>
 
-                <article class="metodo">
-                    <span class="metodo-icone"><ion-icon name="flask-outline"></ion-icon></span>
-                    <span class="metodo-origem">04 / Design</span>
+                <article class="met-card">
+                    <span class="met-icone"><ion-icon name="flask-outline"></ion-icon></span>
+                    <span class="met-origem">04 / Design</span>
                     <h3>Chemex</h3>
                     <p>Design atemporal e filtragem tripla para uma xícara ultra pura, cristalina e sem sedimentos.</p>
-                    <a href="#" class="btn-saiba">Saiba mais</a>
+                    <a href="#" class="met-btn">Saiba mais</a>
                 </article>
-
+            </div>
             </div>
         </section>
 
@@ -336,85 +348,84 @@
                 afeto compartilhado em cada detalhe.
                 </p>
                 <a class="btn btn-insta" href="https://instagram.com/cafevalença" rel="noopener noreferrer" target="_blank">
-                <ion-icon name="camera-outline" class="icon-camera-instagram"></ion-icon>
-                <span>Acesse nosso Instagram</span>
+                <ion-icon name="camera-outline" class="icon-camera-instagram redireciona"></ion-icon>
+                <span class="redireciona">Acesse nosso Instagram</span>
                 </a>
             </div>
             </div>
         </section>
 
-        <section class="depoimentos">
+        <section class="dep" id="depoimentos">
+            <div class="dep-conteudo">
+                <div class="dep-topo">
+                    <span class="dep-etiqueta">Palavras de quem vive a casa</span>
+                    <h2 class="dep-titulo">O que Nossos Visitantes Dizem</h2>
+                    <p class="dep-texto">
+                        Momentos genuínos registrados por quem transforma o nosso espaço na sua segunda casa.
+                    </p>
+                </div>
 
-            <div class="depoimentos-topo">
-                <span class="depoimentos-etiqueta">Palavras de quem vive a casa</span>
-                <h2>O que Nossos Visitantes Dizem</h2>
-                <p>
-                    Momentos genuínos registrados por quem transforma o nosso espaço na sua segunda casa.
-                </p>
-            </div>
-
-            <div class="depoimentos-grid">
-
-                <article class="depoimento">
-                    <div class="estrelas" role="img" aria-label="5 de 5 estrelas">
-                        <ion-icon name="star"></ion-icon>
-                        <ion-icon name="star"></ion-icon>
-                        <ion-icon name="star"></ion-icon>
-                        <ion-icon name="star"></ion-icon>
-                        <ion-icon name="star"></ion-icon>
+                <div class="dep-grid">
+                <div class="dep-card">
+                    <div class="dep-estrelas" role="img" aria-label="5 de 5 estrelas">
+                            <ion-icon name="star"></ion-icon>
+                            <ion-icon name="star"></ion-icon>
+                            <ion-icon name="star"></ion-icon>
+                            <ion-icon name="star"></ion-icon>
+                            <ion-icon name="star"></ion-icon>
                     </div>
                     <blockquote>
                         "O Espresso com grãos do Sul de Minas mudou minha percepção de café. E o carinho da equipe é inacreditável. Você entra cliente e sai amigo. Já faz parte do meu ritual de sábado."
                     </blockquote>
-                    <div class="autor">
+                    <div class="dep-autor">
                         <img src="vendors/img/pessoa_1.png" alt="Foto de Mariana Vasconcelos">
                         <div>
-                            <strong>Mariana Vasconcelos</strong>
-                            <span>Arquiteta & Designer</span>
+                            <span class="titulo-depCard">Mariana Vasconcelos</span>
+                            <span class="profissao">Arquiteta &amp; Designer</span>
                         </div>
                     </div>
-                </article>
+                </div>
 
-                <article class="depoimento">
-                    <div class="estrelas" role="img" aria-label="5 de 5 estrelas">
-                        <ion-icon name="star"></ion-icon>
-                        <ion-icon name="star"></ion-icon>
-                        <ion-icon name="star"></ion-icon>
-                        <ion-icon name="star"></ion-icon>
-                        <ion-icon name="star"></ion-icon>
+                <div class="dep-card">
+                    <div class="dep-estrelas" role="img" aria-label="5 de 5 estrelas">
+                            <ion-icon name="star"></ion-icon>
+                            <ion-icon name="star"></ion-icon>
+                            <ion-icon name="star"></ion-icon>
+                            <ion-icon name="star"></ion-icon>
+                            <ion-icon name="star"></ion-icon>
                     </div>
                     <blockquote>
                         "Trabalho remoto no mezanino duas vezes na semana. A iluminação natural, as tomadas acessíveis, a playlist suave e aquele pão de queijo da Canastra... Não troco por nenhum coworking."
                     </blockquote>
-                    <div class="autor">
+                    <div class="dep-autor">
                         <img src="vendors/img/pessoa_2.png" alt="Foto de Rafael Montenegro">
                         <div>
-                            <strong>Rafael Montenegro</strong>
-                            <span>Diretor Criativo</span>
+                            <span class="titulo-depCard">Rafael Montenegro</span>
+                            <span class="profissao">Diretor Criativo</span>
                         </div>
                     </div>
-                </article>
+                </div>
 
-                <article class="depoimento">
-                    <div class="estrelas" role="img" aria-label="5 de 5 estrelas">
-                        <ion-icon name="star"></ion-icon>
-                        <ion-icon name="star"></ion-icon>
-                        <ion-icon name="star"></ion-icon>
-                        <ion-icon name="star"></ion-icon>
-                        <ion-icon name="star"></ion-icon>
+                <div class="dep-card">
+                    <div class="dep-estrelas" role="img" aria-label="5 de 5 estrelas">
+                            <ion-icon name="star"></ion-icon>
+                            <ion-icon name="star"></ion-icon>
+                            <ion-icon name="star"></ion-icon>
+                            <ion-icon name="star"></ion-icon>
+                            <ion-icon name="star"></ion-icon>
                     </div>
                     <blockquote>
                         "A torta Ópera harmonizada com o café na Chemex foi uma das experiências gastronômicas mais elegantes que tive em São Paulo. Tudo feito com afeto genuíno."
                     </blockquote>
-                    <div class="autor">
+                    <div class="dep-autor">
                         <img src="vendors/img/pessoa_3.png" alt="Foto de Dra. Beatriz Lins">
                         <div>
-                            <strong>Dra. Beatriz Lins</strong>
-                            <span>Médica & Sommelier</span>
+                            <span class="titulo-depCard">Dra. Beatriz Lins</span>
+                            <span class="profissao">Médica &amp; Sommelier</span>
                         </div>
                     </div>
-                </article>
-
+                </div>
+                </div>
             </div>
         </section>
 
@@ -505,7 +516,7 @@
             </div>
         </section>
 
-        <section class="secao secao-creme" id="ambiente">
+        <section class="secao secao-creme" id="ambiente">   
             <div class="conteudo">
             <div class="ambiente-topo">
                 <div class="ambiente-texto">
@@ -537,7 +548,9 @@
             </div>
             <div class="mosaico">
                 <div class="mosaico-item mosaico-largo">
-                <img class="mosaico-foto" src="resources/img/mosaico/balcao.jpg" alt="Balcão de Atendimento da Cafeteria">
+                    <figure class="figure-foto">
+                        <img class="mosaico-foto" src="resources/img/mosaico/balcao.jpg" alt="Balcão de Atendimento da Cafeteria">
+                    </figure>
                 <div class="mosaico-legenda">
                     <span class="mosaico-rotulo">O Balcão</span>
                     <span class="mosaico-titulo">Madeira nobre de reuso &amp; iluminação dourada
@@ -545,28 +558,36 @@
                 </div>
                 </div>
                 <div class="mosaico-item mosaico-alto">
-                <img class="mosaico-foto" src="resources/img/mosaico/espaço-leitura.jpg" alt="Espaço para Leitura interno da cafeteria">
+                    <figure class="figure-foto">
+                        <img class="mosaico-foto" src="resources/img/mosaico/espaço-leitura.jpg" alt="Espaço para Leitura interno da cafeteria">
+                    </figure>
                 <div class="mosaico-legenda">
                     <span class="mosaico-rotulo">Espaço Leitura</span>
                     <span class="mosaico-titulo">Poltronas e silêncio produtivo</span>
                 </div>
                 </div>
                 <div class="mosaico-item mosaico-baixo">
-                <img class="mosaico-foto" src="resources/img/mosaico/varanda-aberta.jpg" alt="Varanda Aberta">
+                    <figure class="figure-foto">
+                        <img class="mosaico-foto" src="resources/img/mosaico/varanda-aberta.jpg" alt="Varanda Aberta">
+                    </figure>
                 <div class="mosaico-legenda">
                     <span class="mosaico-rotulo">Varanda Aberta</span>
                     <span class="mosaico-titulo">Jardim exterior &amp; Pet friendly</span>
                 </div>
                 </div>
                 <div class="mosaico-item mosaico-baixo">
-                <img class="mosaico-foto" src="resources/img/mosaico/design-biofilico.jpg" alt="Design Biolifico">
+                    <figure class="figure-foto">
+                        <img class="mosaico-foto" src="resources/img/mosaico/design-biofilico.jpg" alt="Design Biolifico">
+                    </figure>
                 <div class="mosaico-legenda">
                     <span class="mosaico-rotulo">Design Biofílico</span>
                     <span class="mosaico-titulo">Plantas naturais &amp; texturas orgânicas</span>
                 </div>
                 </div>
                 <div class="mosaico-item mosaico-baixo">
-                <img class="mosaico-foto" src="resources/img/mosaico/mezanino-foco.jpg" alt="Mezanino Interno">
+                    <figure class="figure-foto">
+                        <img class="mosaico-foto" src="resources/img/mosaico/mezanino-foco.jpg" alt="Mezanino Interno">
+                    </figure>
                 <div class="mosaico-legenda">
                     <span class="mosaico-rotulo">Mezanino Foco</span>
                     <span class="mosaico-titulo">Conectividade &amp; Trabalho remoto</span>
@@ -585,7 +606,7 @@
                     <h2 class="titulo titulo-contato">
                     Venha Tomar um Café Conosco
                     </h2>
-                    <div class="contato-lista">
+                    <address class="contato-lista">
                     <a class="contato-item contato-link" href="https://wa.me/5511987654321" rel="noopener noreferrer"
                         target="_blank">
                         <div class="contato-icone">
@@ -625,12 +646,12 @@
                         <span class="contato-endereco">São Paulo - SP, 01410-000</span>
                         </div>
                     </div>
-                    </div>
+                    </address>
                 </div>
                 <a class="btn btn-largo" href="https://www.google.com/maps/search/?api=1&query=Jardins+S%C3%A3o+Paulo+SP"
                     rel="noopener noreferrer" target="_blank">
-                    <ion-icon name="map-outline" class="icon-mapa"></ion-icon>
-                    <span>Ver no Google Maps</span>
+                    <ion-icon name="map-outline" class="icon-mapa redireciona"></ion-icon>
+                    <span class="redireciona">Ver no Google Maps</span>
                 </a>
                 </div>
                 <div class="contato-visual">

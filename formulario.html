@@ -55,151 +55,155 @@
         </nav>
     </header>
     
-    <div class="contato-hero">
-        <div class="contato-hero-texto">
-            <span class="etiqueta"><span class="etiqueta-quadrado"></span>Canal direto & hospitalidade</span>
-            <h1>Vamos Tomar um Café e Conversar?</h1>
+    <section class="ct">
+        <div class="ct-conteudo">
+
+            <div class="ct-hero">
+                <div>
+                    <span class="ct-etiqueta"><span class="ct-quadrado"></span>Canal direto &amp; hospitalidade</span>
+                    <h1 class="ct-titulo">Vamos Tomar um Café e Conversar?</h1>
+                </div>
+                <p class="ct-texto">
+                    Seja para agendar uma degustação guiada, planejar um evento intimista, consultar reservas de mesas ou propor parcerias em microlotes especiais, preencha o formulário abaixo.
+                </p>
+            </div>
+
+            <form class="ct-form" action="#" method="post">
+                <div class="ct-form-topo">
+                    <span class="ct-form-titulo">Formulário de solicitação &amp; diálogo</span>
+                    <span class="ct-form-resposta">
+                        <ion-icon name="time-outline"></ion-icon>
+                        Resposta em até 4h
+                    </span>
+                </div>
+
+                <div class="ct-grid">
+                    <div class="ct-campo">
+                        <label for="nome">Nome Completo *</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+                    </div>
+
+                    <div class="ct-campo">
+                        <label for="email">E-mail Principal *</label>
+                        <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+                    </div>
+
+                    <div class="ct-campo">
+                        <label for="telefone">Telefone / WhatsApp *</label>
+                        <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required>
+                    </div>
+
+                    <div class="ct-campo">
+                        <label for="assunto">
+                            <ion-icon name="document-text-outline"></ion-icon>
+                            Assunto / Motivo do Contato
+                        </label>
+                        <select name="assunto" id="assunto">
+                            <option>Reserva de Mesa ou Degustação</option>
+                            <option>Evento Intimista</option>
+                            <option>Parceria com Produtores</option>
+                            <option>Escola de Baristas</option>
+                            <option>Outro assunto</option>
+                        </select>
+                    </div>
+
+                    <div class="ct-campo ct-largo">
+                        <label for="data">
+                            <ion-icon name="calendar-outline"></ion-icon>
+                            Data &amp; Horário Sugeridos (opcional)
+                        </label>
+                        <input type="datetime-local" id="data" name="data">
+                    </div>
+
+                    <fieldset class="ct-campo ct-largo">
+                        <legend>
+                            <ion-icon name="grid-outline"></ion-icon>
+                            Preferência de Ambiente
+                        </legend>
+                        <div class="ct-opcoes">
+                            <label class="ct-opcao">
+                                <input type="radio" name="ambiente" value="jardim" checked>
+                                <span>Salão do Jardim</span>
+                            </label>
+                            <label class="ct-opcao">
+                                <input type="radio" name="ambiente" value="mezanino">
+                                <span>Mezanino</span>
+                            </label>
+                            <label class="ct-opcao">
+                                <input type="radio" name="ambiente" value="deck">
+                                <span>Deck Pet</span>
+                            </label>
+                            <label class="ct-opcao">
+                                <input type="radio" name="ambiente" value="balcao">
+                                <span>Balcão</span>
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <div class="ct-campo ct-largo">
+                        <label for="mensagem">Mensagem *</label>
+                        <textarea name="mensagem" id="mensagem" rows="5" placeholder="Como podemos te ajudar?" required></textarea>
+                    </div>
+                </div>
+
+                <div class="ct-form-rodape">
+                    <span class="ct-aviso">
+                        <ion-icon name="shield-checkmark-outline"></ion-icon>
+                        Atendimento acolhedor e resposta rápida.
+                    </span>
+                    <button type="submit" class="ct-enviar">
+                        <ion-icon name="paper-plane-outline"></ion-icon>
+                        Enviar Mensagem
+                    </button>
+                </div>
+            </form>
+
         </div>
-        <p>
-            Seja para agendar uma degustação guiada, planejar um evento intimista, consultar reservas de mesas ou propor parcerias em microlotes especiais, preencha o formulário abaixo.
-        </p>
-    </div>
-    <main class="contato-main">
-        <form class="form-contato" action="#" method="post">
-            <div class="form-topo">
-                <span class="form-titulo">Formulario de solicitação & diálogo</span>
-                <span class="form-resposta">
-                    <ion-icon name="time-outline"></ion-icon>
-                    Resposta em até 4H
-                </span>
-            </div>
+    </section>
 
-            <div class="form-grid">
-                <div class="campo">
-                    <label for="nome">Nome Completo</label>
-                    <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
-                </div>
-
-                <div class="campo">
-                    <label for="email">E-mail principal</label>
-                    <input type="email" id="email" name="email" placeholder="seuemial@exemplo" required>
-                </div>
-
-                <div class="campo">
-                    <label for="telefone">Telefone / WhatsApp</label>
-                    <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required>
-                </div>
-
-                <div class="campo">
-                    <label for="assunto">
-                        <ion-icon name="document-text-outline"></ion-icon>
-                        Assunto / Motivo do contato
-                    </label>
-                    <select name="assunto" id="assunto">
-                        <option>Reserva de Mesa ou Degustação</option>
-                        <option>Evento Intimista</option>
-                        <option>Parceria co Produtores</option>
-                        <option>Escola de Baristas</option>
-                        <option>Outro assunto</option>
-                    </select>
-                </div>
-
-                <div class="campo campo-largo">
-                    <label for="data">
-                        <ion-icon name="calendar-outline"></ion-icon>
-                        Data & horário sugeridos (opcional)
-                    </label>
-                    <input type="datetime-local" id="data" name="data">
-                </div>
-
-                <fieldset class="campo campo-largo">
-                    <legend>
-                        <ion-icon name="grid-outline"></ion-icon>
-                        Preferências de ambiente
-                    </legend>
-                    <div class="opcoes">
-                        <label class="opcao">
-                            <input type="radio" name="ambiente" value="Jardim" checked>
-                            <span>Salão do Jardim</span>
-                        </label>
-                        <label class="opcao">
-                            <input type="radio" name="ambiente" value="mezanino">
-                            <span>Mezanino</span>
-                        </label>
-                        <label class="opcao">
-                            <input type="radio" name="ambiente" value="deck">
-                            <span>Deck Pet</span>
-                        </label>
-                        <label class="opcao">
-                            <input type="radio" name="ambiente" value="balcao">
-                            <span>Balcão</span>
-                        </label>
-                    </div>
-                </fieldset>
-
-                <div class="campo campo-largo">
-                    <label for="mensagem">Mensagem</label>
-                    <textarea name="mensagem" id="mensagem" rows="5" placeholder="Como podemos te ajudar?" required></textarea>
-                </div>
-            </div>
-
-            <div class="form-rodape">
-                <span class="form-aviso">
-                    <ion-icon name="shield-checkmark-outline"></ion-icon>
-                    Atendimento acolhedor e resposta rápida.
-                </span>
-                <button type="submit" class="btn-enviar">
-                    <ion-icon name="paper-plane-outline"></ion-icon>
-                    Enviar mensagem
-                </button>
-            </div>
-        </form>
-    </main>
-
-     <!-- RODAPÉ -->
     <footer>
-            <div class="footer-top">
-                <div class="footer-column">
-                    <figure>
-                        <img src="resources/img/logo_espresso_valenca.png" alt="Logo da Espresso Valença Café">
-                    </figure>
-                    <h3>Espresso Valença</h3>
-                    <p>Cafeteria artesanal dedicada à nobreza dos grãos especiais, métodos meticulosos e hospitalidade afetuosa no coração dos Jardins.</p>
-                    <a href="#">@cafevalenca</a>
-                </div>
-                
-                <nav class="footer-column">
-                    <span>Navegação</span>
-                    <ul>
-                        <li><a href="index.html#coffees">Cafés Especiais</a></li>
-                        <li><a href="index.html#menu">Doces &amp; Salgados</a></li>
-                        <li><a href="index.html#metodos">Métodos de Preparo</a></li>
-                        <li><a href="sobre_nos.html">Conheça a Cafeteria</a></li>
-                        <li><a href="formulario.html">Contato</a></li>
-                    </ul>
-                </nav>
+        <div class="footer-top">
+            <div class="footer-column">
+                <figure>
+                    <img src="resources/img/logo_espresso_valenca.png" alt="Logo da Espresso Valença Café">
+                </figure>
+                <h3>Espresso Valença</h3>
+                <p>Cafeteria artesanal dedicada à nobreza dos grãos especiais, métodos meticulosos e hospitalidade afetuosa no coração dos Jardins.</p>
+                <a href="#">@cafevalenca</a>
+            </div>
+            
+            <nav class="footer-column">
+                <span>Navegação</span>
+                <ul>
+                    <li><a href="index.html#coffees">Cafés Especiais</a></li>
+                    <li><a href="index.html#menu-snacks">Doces &amp; Salgados</a></li>
+                    <li><a href="index.html#metodos-preparo">Métodos de Preparo</a></li>
+                    <li><a href="sobre_nos.html">Conheça a Cafeteria</a></li>
+                    <li><a href="formulario.html">Contato</a></li>
+                </ul>
+            </nav>
 
-                <div class="footer-column">
-                    <span>Atendimentos &amp; Visitas</span>
-                    <div class="item-footer">
-                        <ion-icon name="pin"></ion-icon>
-                        <p>Alameda dos Aromas, 420 - Bairro Jardins, São Paulo - SP, 01410-000</p>
-                    </div>
-                    <div class="item-footer">
-                        <ion-icon name="call"></ion-icon>
-                        <p>+55 (11) 5555-5555</p>
-                    </div>
-                    <div class="item-footer">
-                        <ion-icon name="time"></ion-icon>
-                        <p>Terça a Domingo: 08h00 às 20h00</p>
-                    </div>
+            <div class="footer-column">
+                <span>Atendimentos &amp; Visitas</span>
+                <div class="item-footer">
+                    <ion-icon name="pin"></ion-icon>
+                    <p>Alameda dos Aromas, 420 - Bairro Jardins, São Paulo - SP, 01410-000</p>
+                </div>
+                <div class="item-footer">
+                    <ion-icon name="call"></ion-icon>
+                    <p>+55 (11) 5555-5555</p>
+                </div>
+                <div class="item-footer">
+                    <ion-icon name="time"></ion-icon>
+                    <p>Terça a Domingo: 08h00 às 20h00</p>
                 </div>
             </div>
+        </div>
 
-            <div class="footer-bottom">
-                <p>&copy; 2024 Espresso Valença Café Artesanal. Todos os direitos reservados. Feito com paixão e afeto.</p>
-            </div>
-        </footer>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Espresso Valença Café Artesanal. Todos os direitos reservados. Feito com paixão e afeto.</p>
+        </div>
+    </footer>
  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 </body>

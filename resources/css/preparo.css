@@ -1,0 +1,464 @@
+/***************************/
+/********** MENUS **********/
+/***************************/
+
+/* Página Doces & Salgados (página separada, sem rodapé) */
+ion-icon {
+    vertical-align: middle;
+}
+
+/* ---------- Seção ---------- */
+.menu {
+    width: 92%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 50px 0 60px;
+}
+
+/* ---------- Cabeçalho da seção ---------- */
+.menu-topo {
+    max-width: 560px;
+    margin: 0 auto 32px;
+    text-align: center;
+}
+
+.menu-etiqueta {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #82533b;
+}
+
+.menu-topo h2 {
+    margin-bottom: 8px;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 36px;
+    color: #301304;
+}
+
+.menu-topo p {
+    font-size: 20px;
+    line-height: 1.5;
+    color: #51443f;
+}
+
+/* ---------- Grade de cards ---------- */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 36px 32px;
+    align-items: start;   /* um card aberto não estica os vizinhos */
+}
+
+.item-menu {
+    overflow: hidden;
+    border-radius: 4px;
+    background-color: #ffeddf;
+}
+
+.item-menu img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 7 / 5;
+    object-fit: cover;
+    background-color: #e7d3c4;
+}
+
+/* ---------- Título + seta (collapse do Bootstrap) ---------- */
+.item-detalhes {
+    padding: 14px 14px 16px;
+}
+
+.item-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.item-titulo {
+    display: block;
+}
+
+.item-titulo h3 {
+    margin-bottom: 4px;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 22px;
+    line-height: 1.25;
+    color: #301304;
+}
+
+.item-titulo span {
+    font-size: 16px;
+    color: #51443f;
+}
+
+.item-toggle ion-icon {
+    flex-shrink: 0;
+    margin-top: 2px;
+    font-size: 14px;
+    color: #301304;
+    transition: transform 0.25s;
+}
+
+/* seta gira quando o card está aberto (o Bootstrap tira a classe "collapsed") */
+.item-toggle:not(.collapsed) ion-icon {
+    transform: rotate(180deg);
+}
+
+.item-detalhes .collapse p,
+.item-detalhes .collapsing p {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid #f0d3bf;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.item-toggle:focus-visible {
+    outline: 2px solid #301304;
+    outline-offset: 4px;
+}
+
+/*****************************/
+/********** METODOS **********/
+/*****************************/
+
+/* Página Métodos de Preparo (página separada, sem rodapé)
+   Este CSS é independente: não precisa do styles.css para a seção (só o menu do topo usa). */
+.met *,
+.met *::before,
+.met *::after {
+    box-sizing: border-box;
+}
+
+ion-icon {
+    vertical-align: middle;
+}
+
+/* ---------- Seção (mesma escala das seções do index) ---------- */
+.met {
+    width: 100%;
+    padding: 96px 24px;
+    background-color: #fff1e7;
+}
+
+.met-conteudo {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 1152px;
+    margin: 0 auto;
+}
+
+.met h2,
+.met h3,
+.met p {
+    margin: 0;
+}
+
+/* ---------- Cabeçalho (título à esquerda, texto à direita) ---------- */
+.met-topo {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.met-etiqueta {
+    display: block;
+    margin-bottom: 8px;
+    font: 700 9px/16px "Plus Jakarta Sans", sans-serif;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #82533b;
+}
+
+.met-titulo {
+    font: 600 28px/36px "Playfair Display", serif;
+    color: #301304;
+}
+
+.met-texto {
+    max-width: 420px;
+    font: 500 16px/1.5 "Plus Jakarta Sans", sans-serif;
+    color: #51443f;
+}
+
+/* ---------- Cards ---------- */
+.met-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.met-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px 26px 26px;
+    border-radius: 4px;
+    background-color: #fdebdd;
+    text-align: center;
+}
+
+.met-icone {
+    display: grid;
+    place-items: center;
+    width: 58px;
+    height: 58px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    background-color: #fff;
+    font-size: 30px;
+    color: #301304;
+}
+
+.met-origem {
+    margin-bottom: 20px;
+    font: 700 9px/16px "Plus Jakarta Sans", sans-serif;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #6b5a52;
+}
+
+.met-card h3 {
+    margin-bottom: 6px;
+    font: 500 20px/26px "Playfair Display", serif;
+    color: #301304;
+}
+
+.met-card p {
+    margin-bottom: 24px;
+    font: 500 13px/19.5px "Plus Jakarta Sans", sans-serif;
+    color: #51443f;
+}
+
+/* botão sempre no fim do card, mesmo com textos de tamanhos diferentes */
+.met-btn {
+    margin-top: auto;
+    padding: 11px 24px;
+    border-radius: 3px;
+    background-color: #ffdbcb;
+    font: 700 12px/16px "Plus Jakarta Sans", sans-serif;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #301304;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.met-btn:hover {
+    background-color: #f8bda0;
+}
+
+.met-btn:focus-visible {
+    outline: 2px solid #301304;
+    outline-offset: 2px;
+}
+
+/*********************************/
+/********** DEPOIMENTOS **********/
+/*********************************/
+
+/* Página Depoimentos (página separada, sem rodapé)
+   CSS independente: não precisa do styles.css para a seção (só o menu do topo usa).
+   Mesma escala das seções do index. */
+ion-icon {
+    vertical-align: middle;
+}
+
+/* ---------- Seção ---------- */
+.dep {
+    width: 100%;
+    padding: 96px 24px;
+    background-color: #fff1e7;
+}
+
+.dep-conteudo {
+    width: 100%;
+    max-width: 1152px;
+    margin: 0 auto;
+}
+
+.dep *,
+.dep *::before,
+.dep *::after {
+    box-sizing: border-box;
+}
+
+.dep h2,
+.dep p,
+.dep blockquote {
+    margin: 0;
+}
+
+/* ---------- Cabeçalho (centralizado) ---------- */
+.dep-topo {
+    max-width: 760px;
+    margin: 0 auto 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+}
+
+.dep-etiqueta {
+    display: block;
+    margin-bottom: 8px;
+    font: 700 9px/16px "Plus Jakarta Sans", sans-serif;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #82533b;
+}
+
+.dep-titulo {
+    margin-bottom: 4px;
+    font: 600 28px/36px "Playfair Display", serif;
+    color: #301304;
+}
+
+.dep-texto {
+    max-width: 500px;
+    margin: 12px auto 0;
+    font: 500 20px/1.5 "Plus Jakarta Sans", sans-serif;
+    color: #51443f;
+}
+
+/* ---------- Cards ---------- */
+.dep-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+}
+
+.dep-card {
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    border-radius: 4px;
+    background-color: #fdebdd;
+    box-shadow: 0 1px 3px rgba(48, 19, 4, 0.05);
+}
+
+.dep-estrelas {
+    margin-bottom: 18px;
+    font-size: 16px;
+    line-height: 1;
+    letter-spacing: 5px;
+    color: #c88a32;
+}
+
+.dep-card blockquote {
+    margin-bottom: 32px;
+    font: italic 500 14px/1.55 "Plus Jakarta Sans", sans-serif;
+    color: #301304;
+}
+
+/* autor sempre no fim do card, mesmo com textos de tamanhos diferentes */
+.dep-autor {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+}
+
+.dep-autor img {
+    width: 43px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 3px;
+    object-fit: cover;
+}
+
+.profissao {
+    display: block;
+    font: 500 12px/18px "Plus Jakarta Sans", sans-serif;
+    color: #6b5a52;
+}
+
+.titulo-depCard {
+    display: block;
+    font: 600 16px/22px "Plus Jakarta Sans", sans-serif;
+    color: #301304;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 900px) {
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .menu-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .menu-topo h2 {
+        font-size: 28px;
+    }
+}
+
+
+/* ---------- Responsivo ---------- */
+@media only screen and (min-width: 768px) {
+    .met {
+        padding-left: 32px;
+        padding-right: 32px;
+    }
+
+    .met-titulo {
+        font-size: 40px;
+        line-height: 48px;
+    }
+
+    .met-topo {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 40px;
+    }
+
+    .met-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dep {
+        padding-left: 32px;
+        padding-right: 32px;
+    }
+
+    .dep-titulo {
+        font-size: 40px;
+        line-height: 48px;
+    }
+
+    .dep-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media only screen and (min-width: 1024px) {
+    .met-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .dep-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
